@@ -24,7 +24,7 @@ export type TeamMember = {
   phone: string;
   phoneHref: string;
   whatsapp: string;
-  portraitBase?: string;
+  portraitBase: string;
   avatarBase?: string;
   serviceAvatarBase?: string;
   portraitPosition?: string;
@@ -35,9 +35,9 @@ export const TEAM: TeamMember[] = [
   {
     slug: "avocat-andreea-chelaru",
     name: "Andreea Chelaru",
-    portraitBase: "/images/echipa/avocat-andreea-chelaru-4475",
-    avatarBase: "/images/echipa/avocat-andreea-chelaru-4318",
-    serviceAvatarBase: "/images/echipa/avocat-andreea-chelaru-4318-verde",
+    portraitBase: "/images/echipa/avocat-harlau-andreea-chelaru",
+    avatarBase: "/images/echipa/avocat-harlau-andreea-chelaru-articole",
+    serviceAvatarBase: "/images/echipa/avocat-harlau-andreea-chelaru-servicii",
     portraitPosition: "center top",
     phone: "0744 484 136",
     phoneHref: "tel:+40744484136",
@@ -48,7 +48,7 @@ export const TEAM: TeamMember[] = [
   {
     slug: "avocat-razvan-botezatu",
     name: "Răzvan Botezatu",
-    portraitBase: "/images/echipa/avocat-razvan-botezatu-portret",
+    portraitBase: "/images/echipa/avocat-harlau-razvan-botezatu",
     portraitPosition: "center top",
     phone: "0745 272 507",
     phoneHref: "tel:+40745272507",
@@ -57,7 +57,7 @@ export const TEAM: TeamMember[] = [
   {
     slug: "avocat-roxana-chiperi",
     name: "Roxana Chiperi",
-    portraitBase: "/images/echipa/avocat-roxana-chiperi-portret",
+    portraitBase: "/images/echipa/avocat-harlau-roxana-chiperi",
     portraitPosition: "center top",
     phone: "0740 160 507",
     phoneHref: "tel:+40740160507",

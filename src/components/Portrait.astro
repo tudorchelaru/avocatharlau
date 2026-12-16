@@ -15,9 +15,7 @@ const {
   sizes = avatar ? "72px" : "(max-width: 640px) 38vw, 200px",
 } = Astro.props;
 const avatarBase = avatar === "service" ? person.serviceAvatarBase ?? person.avatarBase : person.avatarBase;
-const base = profile
-  ? `/images/echipa/${person.slug}-profil`
-  : person.portraitBase || `/images/echipa/${person.slug}`;
+const base = profile ? `${person.portraitBase}-profil` : person.portraitBase;
 ---
 
 <picture>

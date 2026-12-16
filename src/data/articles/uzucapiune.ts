@@ -10,7 +10,7 @@ export const UZUCAPIUNE_ARTICLE: Article = {
   updated: "2026-12-16",
   authorSlug: "avocat-roxana-chiperi",
   image: {
-    base: "/images/articole/uzucapiune-casa-prispa",
+    base: "/images/articole/uzucapiune-casa-cu-prispa-si-teren",
     alt: "Casă veche cu prispă albastră și curte împrejmuită cu un gard de lemn.",
     width: 1672,
     height: 941,

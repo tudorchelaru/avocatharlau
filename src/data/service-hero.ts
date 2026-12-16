@@ -1,5 +1,5 @@
 export const SERVICE_HERO_IMAGE = {
-  base: "/images/hero/biserica-macbook-v2",
+  base: "/images/hero/birou-cu-laptop-si-vedere-spre-biserica",
   alt: "Un laptop deschis și un stilou pe un birou din lemn, în fața unei ferestre cu vedere spre o biserică.",
   width: 1672,
   height: 941,

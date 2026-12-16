@@ -58,7 +58,7 @@ const people = TEAM.map((p) => ({
   jobTitle: "Avocat",
   telephone: p.phone,
   url: `${SITE.url}/despre-noi#${p.slug}`,
-  image: `${SITE.url}${p.portraitBase || `/images/echipa/${p.slug}`}-600w.webp`,
+  image: `${SITE.url}${p.portraitBase}-600w.webp`,
 }));
 const schemas = [websiteSchema, ...people, ...jsonLd];
 ---
