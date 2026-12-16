@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import wall from "../assets/fundal-contact.png";
+import clothes from "../assets/tinute-contact.png";
 interface Props { contact?: boolean }
 const { contact = false } = Astro.props;
 ---
@@ -19,6 +20,10 @@ const { contact = false } = Astro.props;
     {contact && (
       <Image class="wall" src={wall} width={1536} format="webp" quality={88}
         alt="" loading="eager" aria-hidden="true" />
+      <Image class="clothes" src={clothes} width={1536} format="webp" quality={90}
+        alt="" loading="eager" aria-hidden="true" />
+      <img class="portrait" src="/images/hero/avocat-harlau-razvan-botezatu-contact.webp"
+        width="1536" height="1024" alt="" loading="eager" aria-hidden="true" />
     )}
 </div>
 
@@ -37,8 +42,13 @@ const { contact = false } = Astro.props;
     object-position: center 30%;
   }
   /* Match the photograph's crop exactly. If masking fails the base photo remains visible. */
-  .team-photo .wall { display: none; }
+  .team-photo .wall, .team-photo .clothes, .team-photo .portrait { display: none; }
   @supports (mask-image: url("")) {
+    .team-photo .portrait { display: block; }
+    .team-photo .clothes {
+      display: block;
+      mask: url("/images/hero/tinute-contact.svg") center 30% / cover no-repeat;
+    }
     .team-photo .wall {
       display: block;
       mask: url("/images/hero/fundal-contact.svg") center 30% / cover no-repeat;

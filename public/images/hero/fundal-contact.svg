@@ -15,4 +15,8 @@
     L633 441 L642 449 L529 499 L476 593 L454 521 Q469 470 433 442
     C477 368 468 311 475 238 C467 163 454 111 390 114
     C311 110 278 198 277 317 L242 324 L206 317 Z"/>
+  <!-- Follow the ear and jaw separately so the old bookcase cannot show through. -->
+  <path fill="white" d="M578 298 H617 L618 344 L621 370
+    Q605 364 613 390 L620 401 L621 413 L625 425
+    L631 429 L638 438 L644 449 L601 471 L560 482 Z"/>
 </svg>

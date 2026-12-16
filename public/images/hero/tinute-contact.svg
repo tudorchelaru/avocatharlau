@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <!-- Blend in the surrounding fabric and wall, beyond the garment seams. -->
+  <defs>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <path filter="url(#soft)" fill="white" d="
+    M73 797 Q115 686 163 585 L130 444 Q123 329 206 300
+    L291 302 L330 339 L380 340 L458 377 L493 490
+    L458 568 L479 663 L429 765 L415 805 L349 828
+    L298 838 L273 799 L268 787 L241 794 L235 823 L196 841 L91 815 Z
+    M638 472 L656 474 Q679 524 719 541 L772 479 L791 435
+    L801 461 Q769 622 784 781 L672 736 Z
+    M481 814 Q531 751 602 761 L561 789 L562 854 L509 847 Z
+    M765 769 L821 758 L864 837 L787 861 L802 809 Z"/>
+</svg>
