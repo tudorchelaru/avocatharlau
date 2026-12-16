@@ -13,7 +13,7 @@ interface Props {
 const { title, lead, eyebrow, crumbs } = Astro.props;
 ---
 
-<section class:list={["page-hero", { "page-hero--long": title.length > 65 }]}>
+<section class:list={["page-hero", { "page-hero--long": title.length > 65, "page-hero--photo": Astro.slots.has("photo") }]}>
   <div class="page-hero__copy">
     <nav class="crumbs" aria-label="Breadcrumb">
       <ol>
@@ -42,8 +42,10 @@ const { title, lead, eyebrow, crumbs } = Astro.props;
     )}
     <slot />
   </div>
-  <div class="page-hero__map"><CommunityMap /></div>
-  <CommunityScene hero />
+  <slot name="photo">
+    <div class="page-hero__map"><CommunityMap /></div>
+    <CommunityScene hero />
+  </slot>
 </section>
 
 <script
@@ -124,5 +126,19 @@ const { title, lead, eyebrow, crumbs } = Astro.props;
     .page-hero :global(.community__scene) { min-height: 190px; }
     .page-hero :global(.community-map__place text) { font-size: 23px; }
     .page-hero :global(.community-map__place--main text) { font-size: 32px; }
+  }
+  .page-hero--photo {
+    background: var(--paper);
+    grid-template-columns: minmax(0, 1fr) min(54%, 724px);
+  }
+  .page-hero--photo .page-hero__copy {
+    padding-right: 4vw;
+  }
+  @media (max-width: 1023px) {
+    .page-hero--photo { grid-template-columns: 44% 56%; }
+    .page-hero--photo .page-hero__copy { padding: 22px 24px; }
+  }
+  @media (max-width: 767px) {
+    .page-hero--photo { grid-template-columns: 1fr; }
   }
 </style>
