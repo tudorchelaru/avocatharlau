@@ -1518,20 +1518,38 @@ main:focus {
     right: 0;
     z-index: 40;
     padding-bottom: env(safe-area-inset-bottom);
-    background: var(--paper);
-    border-top: 1px solid var(--line);
-    box-shadow: 0 -6px 25px #20202008;
+    background: #262628;
+    box-shadow: 0 -4px 16px #1326381a;
   }
   .sticky-cta a {
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     text-decoration: none;
     padding: 14px 8px;
-    font-size: 12px;
-    color: var(--burgundy);
-  }
-  .sticky-cta a:last-child {
-    background: var(--burgundy);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
     color: #fff;
+  }
+  .sticky-cta a + a {
+    background-image: linear-gradient(#ffffff40, #ffffff40);
+    background-position: left center;
+    background-repeat: no-repeat;
+    background-size: 1px 22px;
+  }
+  .sticky-cta svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 1.7;
+  }
+  .sticky-cta a:active {
+    background-color: #ffffff14;
+  }
+  .sticky-cta a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -4px;
   }
 }
 @media (max-width: 540px) {
