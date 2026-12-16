@@ -16,15 +16,10 @@ const { detailed = false } = Astro.props;
       data-reveal
       style={`--delay: ${i * 90}ms`}
     >
-      <Portrait person={p} />
+      <Portrait person={p} profile={detailed} sizes="(max-width: 520px) 100vw, 33vw" />
       <div class="team__body">
         <h3>{p.name}</h3>
         <p class="team__role">Avocat</p>
-        <p class="team__intro">
-          {detailed
-            ? "Programările pentru consultații se stabilesc telefonic sau prin formularul de contact."
-            : "Consultanță și reprezentare juridică. Discută direct cu avocatul despre situația ta."}
-        </p>
         {detailed ? (
           <>
             <a class="team__phone" href={p.phoneHref}>
@@ -52,3 +47,16 @@ const { detailed = false } = Astro.props;
     </li>
   ))}
 </ul>
+
+<style>
+  @media (max-width: 520px) {
+    .team--detailed .team__card {
+      grid-template-columns: 1fr;
+    }
+    .team--detailed picture :global(img) {
+      height: auto;
+      min-height: 0;
+      aspect-ratio: 1;
+    }
+  }
+</style>

@@ -11,12 +11,11 @@ export const SITE = {
   email: "contact@avocatharlau.ro",
   // No public address until the Hârlău office is found.
   officeHarlau:
-    "Sediul din Hârlău se deschide în curând. Întâlnirile au loc pe bază de programare.",
+    "În Hârlău, întâlnirile au loc doar cu programare.",
   hours: "Luni – Vineri, 09:00 – 17:00",
   ogImage: "/images/og-avocat-harlau.jpg",
   logoPng: "/images/logo/avocat-harlau-chelaru-botezatu-chiperi-logo.png",
-  facebook: "https://www.facebook.com/avocatiiasi",
-  linkedin: "https://www.linkedin.com/company/bc-laws",
+  facebook: "https://www.facebook.com/avocat.andreea.birca",
 };
 
 export type TeamMember = {
@@ -26,6 +25,8 @@ export type TeamMember = {
   phoneHref: string;
   whatsapp: string;
   portraitBase?: string;
+  avatarBase?: string;
+  serviceAvatarBase?: string;
   portraitPosition?: string;
   excludeAreas?: string[];
 };
@@ -34,18 +35,20 @@ export const TEAM: TeamMember[] = [
   {
     slug: "avocat-andreea-chelaru",
     name: "Andreea Chelaru",
-    portraitBase: "/images/echipa/avocat-andreea-chelaru-site-personal",
+    portraitBase: "/images/echipa/avocat-andreea-chelaru-4475",
+    avatarBase: "/images/echipa/avocat-andreea-chelaru-4318",
+    serviceAvatarBase: "/images/echipa/avocat-andreea-chelaru-4318-verde",
     portraitPosition: "center top",
     phone: "0744 484 136",
     phoneHref: "tel:+40744484136",
     whatsapp: "https://wa.me/40744484136",
     // Practice areas (slugs) this lawyer does not handle; hidden from those pages' contact box.
-    excludeAreas: ["avocat-drept-penal-harlau", "imigrari"],
+    excludeAreas: ["penal", "imigrari"],
   },
   {
     slug: "avocat-razvan-botezatu",
     name: "Răzvan Botezatu",
-    portraitBase: "/images/echipa/avocat-razvan-botezatu-verde-unitar-closeup-v2",
+    portraitBase: "/images/echipa/avocat-razvan-botezatu-portret",
     portraitPosition: "center top",
     phone: "0745 272 507",
     phoneHref: "tel:+40745272507",
@@ -54,7 +57,7 @@ export const TEAM: TeamMember[] = [
   {
     slug: "avocat-roxana-chiperi",
     name: "Roxana Chiperi",
-    portraitBase: "/images/echipa/avocat-roxana-chiperi-birou-ivory-closeup-v3",
+    portraitBase: "/images/echipa/avocat-roxana-chiperi-portret",
     portraitPosition: "center top",
     phone: "0740 160 507",
     phoneHref: "tel:+40740160507",
@@ -76,7 +79,7 @@ export const LOCALITIES = [
 ];
 
 export type Block =
-  { type: "h2" | "h3" | "p"; text: string } | { type: "ul"; items: string[] };
+  { type: "h2" | "h3" | "p"; text: string; id?: string } | { type: "ul"; items: string[] };
 
 export type Area = {
   slug: string;
@@ -94,7 +97,7 @@ type AreaMeta = Omit<Area, "title" | "blocks" | "faq">;
 const AREA_META: AreaMeta[] = [
   {
     slug: "familie",
-    short: "Divorțuri, custodie, partaj și alte aspecte de dreptul familiei.",
+    short: "Divorț, partaj, locuința copilului și pensie de întreținere.",
     seoTitle: "Avocat divorț și dreptul familiei Hârlău",
     seoDescription:
       "Avocați specializați în dreptul familiei în Hârlău. Asistență juridică pentru divorț, custodie, pensie alimentară și partaj.",
@@ -107,14 +110,14 @@ const AREA_META: AreaMeta[] = [
       "Avocați imigrări Hârlău. Asistență juridică pentru permise de muncă, vize, rezidență și cetățenie în România.",
   },
   {
-    slug: "avocat-drept-civil-harlau",
-    short: "Cel mai larg domeniu juridic: proprietate, obligații, succesiuni.",
+    slug: "civil",
+    short: "Proprietate, moșteniri, partaj, contracte și recuperarea datoriilor.",
     seoTitle: "Avocat drept civil Hârlău",
     seoDescription:
       "Avocați drept civil Hârlău. Consultanță și reprezentare în probleme de proprietate, contracte, obligații și succesiuni.",
   },
   {
-    slug: "avocat-drept-penal-harlau",
+    slug: "penal",
     short: "Apărare în cauze penale, asistență în cursul urmăririi penale.",
     seoTitle: "Avocat drept penal Hârlău",
     seoDescription:
@@ -143,7 +146,7 @@ const AREA_META: AreaMeta[] = [
   },
   {
     slug: "proprietate-intelectuala",
-    short: "Mărci, brevete, drepturi de autor și protecție IP.",
+    short: "Înregistrarea mărcilor, brevete și drepturi de autor.",
     seoTitle: "Avocat proprietate intelectuală Hârlău",
     seoDescription:
       "Avocați proprietate intelectuală Hârlău. Înregistrare mărci, brevete, drepturi de autor și litigii de proprietate intelectuală.",
@@ -158,7 +161,7 @@ const AREA_META: AreaMeta[] = [
   },
   {
     slug: "contracte",
-    short: "Redactare, negociere și litigii privind contracte de orice natură.",
+    short: "Redactarea și negocierea contractelor civile și comerciale.",
     seoTitle: "Avocat contracte Hârlău",
     seoDescription:
       "Avocați contracte Hârlău. Redactarea, negocierea și analiza contractelor comerciale și civile, precum și litigii contractuale.",
@@ -166,10 +169,10 @@ const AREA_META: AreaMeta[] = [
   {
     slug: "consultanta-negocieri-medieri",
     short:
-      "Consultanță juridică, negociere și mediere pentru soluționarea disputelor.",
-    seoTitle: "Consultanță juridică și mediere Hârlău",
+      "Te ajutăm să negociezi o înțelegere și te asistăm la mediere.",
+    seoTitle: "Consultanță și asistență la mediere în Hârlău",
     seoDescription:
-      "Consultanță juridică, negocieri și mediere în Hârlău. Soluționarea amiabilă a disputelor cu asistența avocaților experimentați.",
+      "Consultanță juridică în Hârlău, negocieri și asistență la mediere. Analizăm propunerile părților și verificăm acordul înainte de semnare.",
   },
   {
     slug: "societati-comerciale",
@@ -181,7 +184,7 @@ const AREA_META: AreaMeta[] = [
   },
   {
     slug: "asociatii-si-fundatii",
-    short: "Înființare și administrare ONG-uri, asociații și fundații.",
+    short: "Înființarea asociațiilor și fundațiilor și modificarea actelor constitutive.",
     seoTitle: "Avocat asociații și fundații (ONG) Hârlău",
     seoDescription:
       "Avocați asociații și fundații Hârlău. Înființare ONG-uri și consultanță juridică pentru sectorul non-profit.",
@@ -202,8 +205,8 @@ export const AREAS: Area[] = AREA_META.map((m) => ({
 export const FOOTER_AREAS = [
   "familie",
   "imigrari",
-  "avocat-drept-civil-harlau",
-  "avocat-drept-penal-harlau",
+  "civil",
+  "penal",
   "drept-bancar-si-fiscal",
   "accidente-auto-daune",
 ].map((slug) => AREAS.find((a) => a.slug === slug)!);

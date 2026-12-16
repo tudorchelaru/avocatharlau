@@ -34,9 +34,13 @@ export const POST: APIRoute = async ({ request }) => {
   const data = { name: field("name"), email: field("email"), phone: field("phone"), message: field("message") };
 
   if (!data.name || !data.message || (!data.email && !data.phone)) {
-    return reply(request, false, "Completați numele, mesajul și un email sau un telefon.");
+    return reply(request, false, "Completează numele, mesajul și cel puțin o metodă de contact.");
   }
-  if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+  if (/[\r\n]/.test(data.name)) return reply(request, false, "Numele trebuie scris pe un singur rând.");
+  if (data.phone && (!/^\+?[\d ().-]+$/.test(data.phone) || !/^\d{6,15}$/.test(data.phone.replace(/\D/g, "")))) {
+    return reply(request, false, "Verifică numărul de telefon.");
+  }
+  if (data.email && !/^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>"]+$/.test(data.email)) {
     return reply(request, false, "Adresa de email nu este validă.");
   }
   for (const [k, max] of Object.entries(LIMITS)) {
@@ -44,12 +48,12 @@ export const POST: APIRoute = async ({ request }) => {
   }
 
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM, CONTACT_TO } = process.env;
-  if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS) {
+  const port = Number(SMTP_PORT || 587);
+  if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !Number.isInteger(port) || port < 1 || port > 65535) {
     console.error("[contact] SMTP is not configured (SMTP_HOST / SMTP_USER / SMTP_PASS).");
-    return reply(request, false, "Serviciul de email nu este configurat.");
+    return reply(request, false, "Mesajul nu a putut fi trimis. Te rugăm să ne contactezi telefonic.");
   }
 
-  const port = Number(SMTP_PORT || 587);
   const transporter = nodemailer.createTransport({
     host: SMTP_HOST,
     port,
@@ -68,8 +72,8 @@ export const POST: APIRoute = async ({ request }) => {
       text,
       html,
     });
-  } catch (err) {
-    console.error("[contact] sendMail failed:", err);
+  } catch {
+    console.error("[contact] sendMail failed");
     return reply(request, false, "Mesajul nu a putut fi trimis.");
   }
 

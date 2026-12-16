@@ -1,0 +1,10 @@
+---
+interface Props { hero?: boolean }
+const { hero = false } = Astro.props;
+---
+<div class="community__scene">
+  <picture aria-hidden="true">
+    <source type="image/avif" srcset="/images/comunitate/peisaj-comunitate-960w.avif 960w, /images/comunitate/peisaj-comunitate-1600w.avif 1600w" sizes="(max-width: 767px) 100vw, 52vw" />
+    <img src="/images/comunitate/peisaj-comunitate-1600w.webp" width="2172" height="724" alt="" loading={hero ? "eager" : "lazy"} fetchpriority={hero ? "high" : undefined} decoding="async" />
+  </picture>
+</div>

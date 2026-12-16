@@ -7,6 +7,10 @@ import { listedArticles, ARTICLE_CATEGORIES, articlePath, publishedArticles, for
 import { SERVICE_HERO_IMAGE } from "../data/service-hero";
 import { SITE } from "../data/site";
 export const prerender = true;
+const fallbackSrcset = (format: string) =>
+  SERVICE_HERO_IMAGE.widths
+    .map((width) => `${SERVICE_HERO_IMAGE.base}-${width}w.${format} ${width}w`)
+    .join(", ");
 const schema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
@@ -26,38 +30,29 @@ const schema = {
 
 <Base
   title="Articole juridice – informații utile"
-  description="Articole despre familie, proprietate, muncă și ședere în România. Caută după subiect și descoperă explicații juridice utile."
+  description="Articole despre moșteniri, proprietate, călătorii cu copiii în străinătate și audieri în dosare penale."
   path="/articole"
   jsonLd={[schema]}
 >
   <PageHero
-    service
     eyebrow="Informații utile"
-    title="Mai multă claritate. Decizii informate."
-    lead="Descoperă explicații juridice și perspective despre situații care te pot privi pe tine, familia sau afacerea ta."
+    title="Articole juridice"
+    lead="Ce spune legea, ce drepturi ai și cum poți proceda în situațiile cu care te confrunți."
     crumbs={[{ label: "Articole" }]}
-    image={SERVICE_HERO_IMAGE}
   />
   <section
     class="section articles-section"
     id="lista-articole"
-    aria-labelledby="articles-title"
+    aria-label="Lista articolelor"
   >
     <div class="wrap">
-      <header class="section__head">
-        <p class="eyebrow">Articole juridice</p>
-        <h2 id="articles-title">Ce e bine să știi.</h2>
-        <p class="articles-source">
-          Perspective și explicații juridice pentru tine, familia și afacerea ta.
-        </p>
-      </header>
       <div class="articles-tools" hidden>
         <div class="articles-search">
           <label for="article-search">Caută un articol</label>
           <input
             id="article-search"
             type="search"
-            placeholder="De exemplu: divorț, pensie, proprietate…"
+            placeholder="Caută după subiect, de exemplu moștenire"
             autocomplete="off"
           />
         </div>
@@ -102,19 +97,19 @@ const schema = {
                   type="image/avif"
                   srcset={article.image
                     ? `${article.image.base}-480w.avif 480w, ${article.image.base}-768w.avif 768w, ${article.image.base}-1200w.avif 1200w`
-                    : "/images/hero/hero-biserica-balanta-v2-480w.avif 480w, /images/hero/hero-biserica-balanta-v2-768w.avif 768w"}
+                    : fallbackSrcset("avif")}
                   sizes="(max-width: 767px) 100vw, 40vw"
                 />
                 <img
                   src={article.image
                     ? `${article.image.base}-768w.webp`
-                    : "/images/hero/hero-biserica-balanta-v2-768w.webp"}
+                    : `${SERVICE_HERO_IMAGE.base}-1024w.webp`}
                   srcset={article.image
                     ? `${article.image.base}-480w.webp 480w, ${article.image.base}-768w.webp 768w, ${article.image.base}-1200w.webp 1200w`
-                    : undefined}
+                    : fallbackSrcset("webp")}
                   sizes="(max-width: 767px) 100vw, 40vw"
-                  width="768"
-                  height={article.image ? 432 : 960}
+                  width={article.image ? 768 : SERVICE_HERO_IMAGE.width}
+                  height={article.image ? 432 : SERVICE_HERO_IMAGE.height}
                   style={article.image?.position ? `object-position: ${article.image.position}` : undefined}
                   alt=""
                   loading="lazy"

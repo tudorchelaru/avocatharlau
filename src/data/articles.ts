@@ -125,6 +125,6 @@ export const ARTICLES: Article[] = [
 
 export const articlePath = (article: Pick<Article, "slug">) => `/articole/${article.slug}`;
 export const publishedArticles = ARTICLES.filter((article) => article.status === "published");
-export const listedArticles = publishedArticles.length ? publishedArticles : ARTICLES;
+export const listedArticles = publishedArticles;
 export const ARTICLE_CATEGORIES = [...new Set(listedArticles.map((article) => article.category))];
 export const formatArticleDate = (date: string) => new Intl.DateTimeFormat("ro-RO", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));

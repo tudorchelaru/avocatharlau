@@ -22,8 +22,8 @@ const contactPage = {
 >
   <PageHero
     eyebrow="Contact"
-    title="Să discutăm despre situația ta."
-    lead="Sună-ne sau trimite-ne un mesaj. Pentru o consultație, stabilim împreună o programare."
+    title="Contact și programări"
+    lead="Pentru o consultație, sună unul dintre avocați, scrie-ne pe WhatsApp sau folosește formularul de mai jos."
     crumbs={[{ label: "Contact" }]}
   />
 
@@ -85,12 +85,11 @@ const contactPage = {
               maxlength="120"
             />
           </label>
+          <small id="contact-hint">Lasă-ne o adresă de email sau un număr de telefon.</small>
           <label>
-            <span>
-              Email <small>(email sau telefon necesar)</small>
-            </span>
+            <span>Email</span>
             <input
-              name="email"
+              name="email" aria-describedby="contact-hint"
               type="email"
               autocomplete="email"
               maxlength="160"
@@ -98,7 +97,7 @@ const contactPage = {
           </label>
           <label>
             <span>Telefon</span>
-            <input name="phone" type="tel" autocomplete="tel" maxlength="40" />
+            <input name="phone" aria-describedby="contact-hint" type="tel" autocomplete="tel" maxlength="40" />
           </label>
           <label>
             <span>Mesaj</span>
@@ -147,12 +146,12 @@ const contactPage = {
       if (q === "ok")
         show(
           true,
-          "Mesajul a fost trimis. Vă vom contacta în cel mai scurt timp.",
+          "Am primit mesajul. Îți vom răspunde la adresa de email sau la numărul indicat.",
         );
       if (q === "eroare")
         show(
           false,
-          "A apărut o eroare la trimiterea mesajului. Vă rugăm să încercați din nou sau să ne sunați.",
+          "Mesajul nu a fost trimis. Încearcă din nou sau sună-ne la 0744 484 136.",
         );
 
       form.addEventListener("submit", function (e) {
@@ -164,7 +163,7 @@ const contactPage = {
           !d.get("message") ||
           (!d.get("email") && !d.get("phone"))
         ) {
-          show(false, "Completați numele, mesajul și un email sau un telefon.");
+          show(false, "Completează numele, mesajul și cel puțin o metodă de contact.");
           return;
         }
         btn.disabled = true;
@@ -181,13 +180,13 @@ const contactPage = {
               form.reset();
               show(
                 true,
-                "Mesajul a fost trimis. Vă vom contacta în cel mai scurt timp.",
+                "Am primit mesajul. Îți vom răspunde la adresa de email sau la numărul indicat.",
               );
             } else {
               show(
                 false,
                 (res.error || "A apărut o eroare.") +
-                  " Ne puteți suna la " +
+                  " Ne poți suna la " +
                   "0744 484 136.",
               );
             }
@@ -195,7 +194,7 @@ const contactPage = {
           .catch(function () {
             show(
               false,
-              "A apărut o eroare la trimiterea mesajului. Vă rugăm să încercați din nou sau să ne sunați.",
+              "Mesajul nu a fost trimis. Încearcă din nou sau sună-ne la 0744 484 136.",
             );
           })
           .finally(function () {

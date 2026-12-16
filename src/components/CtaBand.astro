@@ -2,13 +2,9 @@
 import { SITE } from "../data/site";
 import Icon from "./Icon.astro";
 interface Props {
-  title?: string;
-  text?: string;
   phone?: { display: string; href: string };
 }
 const {
-  title = "Ai nevoie de îndrumare juridică?",
-  text = "Discută cu noi. Suntem aici pentru tine.",
   phone = { display: SITE.phone, href: SITE.phoneHref },
 } = Astro.props;
 ---
@@ -17,9 +13,7 @@ const {
   <Icon name="scales" class="cta-band__decoration" />
   <div class="wrap cta-band__inner" data-reveal>
     <div>
-      <p class="eyebrow">Contact</p>
-      <h2>{title}</h2>
-      <p>{text}</p>
+      <h2>Programări pentru consultații</h2>
     </div>
     <div class="cta-band__actions">
       <a href="/contact" class="btn btn--light">

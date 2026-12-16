@@ -3,8 +3,9 @@ import Base from "../layouts/Base.astro";
 import PageHero from "../components/PageHero.astro";
 import CtaBand from "../components/CtaBand.astro";
 import Portrait from "../components/Portrait.astro";
-import { SERVICE_HERO_IMAGE } from "../data/service-hero";
 import { SITE, AREAS, TEAM, type Area } from "../data/site";
+
+import { publishedArticles, articlePath } from "../data/articles";
 
 export const prerender = true;
 
@@ -17,6 +18,10 @@ export function getStaticPaths() {
 
 const { area } = Astro.props as { area: Area };
 const path = `/${area.slug}`;
+const topics = area.blocks.flatMap((b) => b.type === "h2" && b.id ? [{ id: b.id, text: b.text }] : []);
+const related = publishedArticles.filter((article) =>
+  article.sections.some((section) => section.links?.some((link) => link.url === path)),
+);
 const team = TEAM.filter((p) => !p.excludeAreas?.includes(area.slug));
 // The first lawyer who handles this area is the page's call-to-action number.
 const phone = { display: team[0].phone, href: team[0].phoneHref };
@@ -58,10 +63,8 @@ const faqSchema = area.faq.length
   phone={phone}
 >
   <PageHero
-    service
     eyebrow="Domenii de activitate"
     title={area.title}
-    image={SERVICE_HERO_IMAGE}
     lead={area.short}
     crumbs={[{ label: "Servicii", href: "/servicii" }, { label: area.title }]}
   />
@@ -69,6 +72,11 @@ const faqSchema = area.faq.length
   <section class="section">
     <div class="wrap article">
       <article class="prose">
+        {topics.length > 0 && (
+          <nav aria-label="În această pagină">
+            <ul>{topics.map((topic) => <li><a href={`#${topic.id}`}>{topic.text}</a></li>)}</ul>
+          </nav>
+        )}
         {area.blocks.map((b) =>
           b.type === "ul" ? (
             <ul class="checklist">
@@ -77,7 +85,7 @@ const faqSchema = area.faq.length
               ))}
             </ul>
           ) : b.type === "h2" ? (
-            <h2>{b.text}</h2>
+            <h2 id={b.id} style={b.id && "scroll-margin-top: 8rem"}>{b.text}</h2>
           ) : b.type === "h3" ? (
             <h3>{b.text}</h3>
           ) : (
@@ -96,6 +104,12 @@ const faqSchema = area.faq.length
                 </details>
               ))}
             </div>
+          </>
+        )}
+        {related.length > 0 && (
+          <>
+            <h2>Articole pe această temă</h2>
+            <ul>{related.map((article) => <li><a href={articlePath(article)}>{article.title}</a></li>)}</ul>
           </>
         )}
       </article>
@@ -117,13 +131,12 @@ const faqSchema = area.faq.length
           </ul>
         </nav>
         <div class="aside__card aside__card--dark">
-          <p class="eyebrow">Programare</p>
-          <p class="aside__title">Discutăm situația dumneavoastră</p>
+          <p class="aside__title">Programări</p>
           <ul class="aside__people">
             {team.map((p) => (
               <li>
                 <div class="aside__portrait">
-                  <Portrait person={p} sizes="72px" />
+                  <Portrait person={p} avatar="service" />
                 </div>
                 <div class="aside__person-details">
                   <span class="aside__person-name">{p.name}</span>

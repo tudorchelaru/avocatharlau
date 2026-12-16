@@ -1,84 +1,49 @@
 ---
 import { SITE } from "../data/site";
+import CommunityMap from "./CommunityMap.astro";
+import CommunityScene from "./CommunityScene.astro";
 
 interface Props {
   title: string;
-  service?: boolean;
   lead?: string;
   eyebrow?: string;
   crumbs: { label: string; href?: string }[];
-  image?: {
-    base: string;
-    alt: string;
-    width?: number;
-    height?: number;
-    widths?: number[];
-    aspectRatio?: string;
-    position?: string;
-  };
 }
 
-const { title, lead, eyebrow, crumbs, image, service = false } = Astro.props;
-const imageWidths = image?.widths || [768, 1200, 1536];
-const imageSrcset = (format: string) =>
-  imageWidths
-    .map((width) => `${image?.base}-${width}w.${format} ${width}w`)
-    .join(", ");
-const imageFallbackWidth =
-  imageWidths.length > 2 ? imageWidths[1] : imageWidths[0];
+const { title, lead, eyebrow, crumbs } = Astro.props;
 ---
 
-<section class:list={["page-hero", { "page-hero--photo": image, "page-hero--service": service }]}>
-  <div class:list={["wrap", { "page-hero__grid": image }]}>
-    <div class="page-hero__copy">
-      <nav class="crumbs" aria-label="Breadcrumb">
-        <ol>
+<section class:list={["page-hero", { "page-hero--long": title.length > 65 }]}>
+  <div class="page-hero__copy">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li>
+          <a href="/">Acasă</a>
+        </li>
+        {crumbs.map((c) => (
           <li>
-            <a href="/">Acasă</a>
+            {c.href ? (
+              <a href={c.href}>{c.label}</a>
+            ) : (
+              <span aria-current="page">{c.label}</span>
+            )}
           </li>
-          {crumbs.map((c) => (
-            <li>
-              {c.href ? (
-                <a href={c.href}>{c.label}</a>
-              ) : (
-                <span aria-current="page">{c.label}</span>
-              )}
-            </li>
-          ))}
-        </ol>
-      </nav>
-      {eyebrow && <p class="eyebrow hero-enter">{eyebrow}</p>}
-      <h1 class="hero-enter" style="--delay: 90ms">
-        {title}
-      </h1>
-      {lead && (
-        <p class="page-hero__lead hero-enter" style="--delay: 180ms">
-          {lead}
-        </p>
-      )}
-    </div>
-    {image && (
-      <picture class="page-hero__image">
-        <source
-          type="image/avif"
-          srcset={imageSrcset("avif")}
-          sizes={service ? "(max-width: 767px) 100vw, 42vw" : "(max-width: 767px) 100vw, 55vw"}
-        />
-        <img
-          src={`${image.base}-${imageFallbackWidth}w.webp`}
-          srcset={imageSrcset("webp")}
-          sizes={service ? "(max-width: 767px) 100vw, 42vw" : "(max-width: 767px) 100vw, 55vw"}
-          width={image.width || 1536}
-          height={image.height || 1024}
-          style={`--page-hero-image-ratio: ${image.aspectRatio || "3 / 2"}; object-position: ${image.position || "center"};`}
-          alt={image.alt}
-          loading="eager"
-          fetchpriority="high"
-          decoding="async"
-        />
-      </picture>
+        ))}
+      </ol>
+    </nav>
+    {eyebrow && <p class="eyebrow hero-enter">{eyebrow}</p>}
+    <h1 class="hero-enter" style="--delay: 90ms">
+      {title}
+    </h1>
+    {lead && (
+      <p class="page-hero__lead hero-enter" style="--delay: 180ms">
+        {lead}
+      </p>
     )}
+    <slot />
   </div>
+  <div class="page-hero__map"><CommunityMap /></div>
+  <CommunityScene hero />
 </section>
 
 <script
@@ -95,3 +60,69 @@ const imageFallbackWidth =
     })),
   })}
 />
+
+<style>
+  .page-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(230px, 21vw, 360px) 44%;
+    align-items: center;
+    background: #f1eae1;
+    padding: 0;
+  }
+  .page-hero__copy {
+    padding: 28px 1vw 36px clamp(30px, (100vw - 1296px) / 2, 19vw);
+    overflow-wrap: anywhere;
+  }
+  .crumbs ol { margin-bottom: 20px; }
+  .crumbs li:last-child span { display: inline; }
+  .crumbs li:last-child { padding-block: 10px; }
+  .crumbs li:last-child {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 60%;
+  }
+  .eyebrow { margin-bottom: 14px; }
+  .page-hero h1 {
+    font-size: clamp(33px, 3.1vw, 48px);
+    line-height: 1.08;
+    margin-bottom: 16px;
+    text-wrap: balance;
+  }
+  .page-hero__lead {
+    font-size: clamp(15px, 1.1vw, 17px);
+    line-height: 1.55;
+    color: #48464a;
+  }
+  .page-hero__map { padding: 20px 4%; }
+  .page-hero :global(.community__scene) {
+    align-self: stretch;
+    clip-path: polygon(11% 0, 100% 0, 100% 100%, 0 100%);
+    border-radius: 0;
+  }
+  @media (min-width: 1024px) {
+    .page-hero { min-height: 420px; }
+    .page-hero--long .page-hero__copy { padding-block: 16px 22px; }
+    .page-hero--long .crumbs ol { margin-bottom: 10px; }
+    .page-hero--long h1 { font-size: clamp(29px, 2.45vw, 36px); }
+  }
+  @media (max-width: 1200px) {
+    .page-hero { grid-template-columns: minmax(0, 1fr) 24% 40%; }
+    .page-hero :global(.community-map__place text) { font-size: 19px; }
+    .page-hero :global(.community-map__place--main text) { font-size: 28px; }
+  }
+  @media (max-width: 900px) {
+    .page-hero { grid-template-columns: minmax(0, 1fr) 29% 33%; }
+    .page-hero__copy { padding: 20px 0 28px 24px; }
+    .page-hero h1 { font-size: 30px; }
+    .crumbs ol { margin-bottom: 10px; }
+  }
+  @media (max-width: 767px) {
+    .page-hero { grid-template-columns: min(48%, 265px) 1fr; }
+    .page-hero__copy { grid-column: 1 / -1; padding: 16px 22px 22px; }
+    .page-hero__map { padding: 6px 6% 0; }
+    .page-hero :global(.community__scene) { min-height: 190px; }
+    .page-hero :global(.community-map__place text) { font-size: 23px; }
+    .page-hero :global(.community-map__place--main text) { font-size: 32px; }
+  }
+</style>

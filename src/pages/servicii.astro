@@ -3,7 +3,6 @@ import Base from "../layouts/Base.astro";
 import PageHero from "../components/PageHero.astro";
 import ServiceGrid from "../components/ServiceGrid.astro";
 import CtaBand from "../components/CtaBand.astro";
-import { SERVICE_HERO_IMAGE } from "../data/service-hero";
 export const prerender = true;
 ---
 
@@ -13,11 +12,9 @@ export const prerender = true;
   path="/servicii"
 >
   <PageHero
-    service
     eyebrow="Serviciile noastre"
-    title="Cu ce te putem ajuta."
-    image={SERVICE_HERO_IMAGE}
-    lead="Alege domeniul relevant pentru situația ta. Pe fiecare pagină găsești informații și datele de contact ale avocaților care te pot ajuta."
+    title="Cu ce te putem ajuta?"
+    lead="Alege un domeniu ca să vezi ce fel de cazuri preluăm și ce avocat poți contacta."
     crumbs={[{ label: "Servicii" }]}
   />
   <section class="section">

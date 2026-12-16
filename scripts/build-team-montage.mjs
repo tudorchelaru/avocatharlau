@@ -8,7 +8,7 @@ const width = 1536,
 const people = [
   {
     name: "Andreea Chelaru",
-    path: "public/images/hero/sources/andreea-chelaru-5F8A4484.jpg",
+    path: "assets/work/images/hero/sources/andreea-chelaru-5F8A4484.jpg",
     w: 660,
     h: 990,
     x: 65,
@@ -40,7 +40,7 @@ const people = [
     face: { left: 272, top: 451, width: 103, height: 105 },
   },
 ];
-const background = at("public/images/hero/birou-verde-fundal.png");
+const background = at("assets/work/images/hero/birou-verde-fundal.png");
 const layers = [],
   originals = [];
 for (const p of people) {
@@ -93,7 +93,7 @@ for (const { p, photo } of originals) {
     throw new Error(`Original face pixels changed for ${p.name}`);
   checks.push({ person: p.name, originalFacePixelsMatch: true });
 }
-const basename = at("public/images/hero/avocati-fotomontaj-original");
+const basename = at("assets/work/images/hero/avocati-fotomontaj-original");
 await fs.writeFile(basename + ".png", final);
 for (const size of [768, 1200, 1536]) {
   await sharp(final)

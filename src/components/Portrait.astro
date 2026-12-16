@@ -2,18 +2,33 @@
 import type { TeamMember } from "../data/site";
 interface Props {
   person: TeamMember;
+  profile?: boolean;
+  avatar?: "service" | "article";
   eager?: boolean;
   sizes?: string;
 }
 const {
   person,
+  profile = false,
+  avatar,
   eager = false,
-  sizes = "(max-width: 640px) 38vw, 200px",
+  sizes = avatar ? "72px" : "(max-width: 640px) 38vw, 200px",
 } = Astro.props;
-const base = person.portraitBase || `/images/echipa/${person.slug}`;
+const avatarBase = avatar === "service" ? person.serviceAvatarBase ?? person.avatarBase : person.avatarBase;
+const base = profile
+  ? `/images/echipa/${person.slug}-profil`
+  : person.portraitBase || `/images/echipa/${person.slug}`;
 ---
 
 <picture>
+  {avatar && avatarBase && (
+    <source
+      type="image/webp"
+      srcset={`${avatarBase}-72w.webp 1x, ${avatarBase}-144w.webp 2x, ${avatarBase}-216w.webp 3x`}
+      width="72"
+      height="72"
+    />
+  )}
   <source
     type="image/avif"
     srcset={`${base}-400w.avif 400w, ${base}-600w.avif 600w`}

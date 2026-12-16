@@ -4,7 +4,6 @@ import PageHero from "../components/PageHero.astro";
 import { SITE } from "../data/site";
 
 export const prerender = true;
-const op = `${SITE.firm} (${SITE.name})`;
 ---
 
 <Base
@@ -21,14 +20,15 @@ const op = `${SITE.firm} (${SITE.name})`;
     <div class="wrap article">
       <div class="prose">
         <p>
-          {op} respectă confidențialitatea datelor dumneavoastră personale și se
+          {SITE.name} respectă confidențialitatea datelor dumneavoastră personale și se
           angajează să le protejeze în conformitate cu Regulamentul General
           privind Protecția Datelor (GDPR – Regulamentul UE 2016/679) și
           legislația națională aplicabilă.
         </p>
 
-        <h2>1. Operatorul de date</h2>
-        <p>Operatorul de date personale este {op}.</p>
+        <h2>1. Operatorul datelor și contact</h2>
+        <p>Operatorul indicat pentru formularul de pe {SITE.name} este {SITE.firm}.</p>
+        <p>Pentru întrebări privind datele personale, scrieți la <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
 
         <h2>2. Ce date colectăm</h2>
         <p>
@@ -36,22 +36,13 @@ const op = `${SITE.firm} (${SITE.name})`;
           următoarele date personale:
         </p>
         <ul class="checklist">
-          <li>Numele și prenumele</li>
-          <li>Adresa de email</li>
-          <li>Numărul de telefon</li>
+          <li>Numele</li>
+          <li>Adresa de email sau numărul de telefon, ori ambele dacă le furnizați</li>
           <li>Mesajul transmis</li>
         </ul>
 
         <h2>3. Scopul prelucrării datelor</h2>
-        <p>Datele personale colectate sunt utilizate exclusiv pentru:</p>
-        <ul class="checklist">
-          <li>
-            Răspunderea la solicitările dumneavoastră transmise prin formularul
-            de contact
-          </li>
-          <li>Contactarea dumneavoastră în legătură cu cererea formulată</li>
-          <li>Furnizarea serviciilor juridice solicitate</li>
-        </ul>
+        <p>Folosim datele colectate exclusiv pentru a răspunde solicitărilor dumneavoastră, pentru a vă contacta în legătură cu cererea transmisă și pentru a furniza serviciile juridice solicitate.</p>
 
         <h2>4. Temeiul juridic al prelucrării</h2>
         <p>
@@ -71,7 +62,7 @@ const op = `${SITE.firm} (${SITE.name})`;
 
         <h2>6. Transferul datelor către terți</h2>
         <p>
-          Nu transmitem datele dumneavoastră personale către terți, cu excepția
+          Furnizorii de găzduire și email pot prelucra datele pentru transmiterea mesajului. În rest, nu transmitem datele către terți, cu excepția
           cazurilor prevăzute de lege sau atunci când este necesar pentru
           furnizarea serviciilor juridice solicitate.
         </p>

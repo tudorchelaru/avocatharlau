@@ -4,70 +4,63 @@
   "blocks": [
    {
     "type": "p",
-    "text": "Familia este o formă socială de bază, realizată prin căsătorie, care unește pe soți (părinți) și pe descendenții acestora (copiii necăsătoriți) formând un tot unitar."
-   },
-   {
-    "type": "p",
-    "text": "Familia trebuie să fie susținută, încurajată de fiecare stat în parte, garantând libertatea, egalitatea și respectarea drepturilor membrilor familiei."
-   },
-   {
-    "type": "p",
-    "text": "Formarea unei astfel de celule trebuie pe lângă factorul iubire să aibă în vedere și factorul patrimoniu, factorul de egalitate în drepturi dar și în obligații."
+    "text": "Dacă te gândești la divorț, putem discuta unde vor locui copiii, cum se stabilește pensia de întreținere și cum se împart bunurile."
    },
    {
     "type": "h2",
-    "text": "Servicii pentru formarea familiei"
+    "text": "Divorț și partaj"
    },
    {
     "type": "ul",
     "items": [
-     "Întocmiri convenție matrimonială — contract prenupțial — separarea bunurilor înainte de încheierea căsătoriei",
-     "Acțiuni în instanță pentru recunoașteri / tăgadă paternitate",
-     "Adopția de copii"
+     "Asistență și reprezentare la divorț",
+     "Împărțirea bunurilor comune",
+     "Stabilirea sau modificarea pensiei de întreținere pentru copii ori foștii soți",
+     "Stabilirea locuinței copilului și a programului de legături personale"
     ]
    },
    {
     "type": "h2",
-    "text": "Servicii în situații de neînțelegeri familiale"
+    "text": "Cum decurge divorțul în două situații diferite"
    },
    {
     "type": "p",
-    "text": "Alteori, însă, această unitate eșuează, ajungând ca relațiile din interiorul familiei să sufere schimbări în așa măsură încât se ajunge la neînțelegeri între soți sau între părinți și copii."
+    "text": "Dacă amândoi vreți să divorțați, discutați și despre numele pe care îl va purta fiecare. Dacă aveți copii minori, contează și unde vor locui, cum vor păstra legătura cu fiecare părinte și cum veți împărți cheltuielile. În funcție de ce ați stabilit, putem verifica dacă divorțul la notar este o opțiune."
+   },
+   {
+    "type": "p",
+    "text": "Dacă sunteți de acord cu divorțul, dar nu și cu locuința copilului, puteți cere instanței să decidă asupra acestui aspect. La prima discuție ajută să descrii o săptămână obișnuită a copilului, de la drumul la școală până la timpul petrecut cu fiecare părinte."
+   },
+   {
+    "type": "h2",
+    "text": "Alte probleme de familie"
    },
    {
     "type": "ul",
     "items": [
-     "Asistare / reprezentare divorțuri",
-     "Asistare / reprezentare partaje de bunuri comune",
-     "Asistare / reprezentare situații de abandonuri copii",
-     "Solicitări de stabilire / modificare pensie de întreținere între foștii soți sau față de copiii lor minori"
+     "Redactarea convențiilor matrimoniale, inclusiv pentru separația de bunuri",
+     "Recunoașterea și tăgada paternității",
+     "Adopții",
+     "Asistență în cazuri de abandon al copilului"
     ]
-   },
-   {
-    "type": "h2",
-    "text": "Abordarea noastră"
-   },
-   {
-    "type": "p",
-    "text": "Cabinetul nostru de avocatură oferă servicii juridice profesioniste în situații litigioase de dreptul familiei, putând consilia părțile în toate aspectele juridice menționate, pentru ajungerea la un echilibru comun în relațiile de familie pentru părțile implicate."
    }
   ],
   "faq": [
    {
     "q": "Cât durează un proces de divorț?",
-    "a": "Durata depinde de forma divorțului și de complexitatea cauzei. Un divorț prin acordul soților se poate finaliza în câteva săptămâni, în timp ce un divorț cu cereri privind custodia sau partajul poate dura considerabil mai mult. La prima consultație vă putem oferi o estimare pentru situația dumneavoastră concretă."
+    "a": "Contează dacă amândoi vreți să divorțați și dacă ați convenit unde vor locui copiii. După ce aflăm ce mai aveți de stabilit, putem estima durata procedurii."
    },
    {
     "q": "Divorț la notar sau în instanță — care este varianta potrivită?",
-    "a": "Divorțul la notar este posibil doar prin acordul ambilor soți asupra tuturor aspectelor, inclusiv al celor privind copiii minori. Dacă există neînțelegeri privind custodia, pensia de întreținere sau partajul, este necesară instanța. Vă putem consilia asupra variantei potrivite și vă reprezentăm în ambele proceduri."
+    "a": "La prima discuție verificăm dacă sunt îndeplinite condițiile pentru divorțul la notar. Dacă există neînțelegeri, spune-ne ce anume a rămas de discutat despre copii, numele după divorț sau bunurile comune."
    },
    {
     "q": "Cum se stabilește custodia copilului?",
-    "a": "Instanța decide întotdeauna în funcție de interesul superior al copilului. Regula este autoritatea părintească comună, iar locuința copilului se stabilește la unul dintre părinți, ținând cont de vârsta copilului, de legăturile afective și de condițiile oferite de fiecare părinte."
+    "a": "Când spui „custodie”, te poți referi la cine ia deciziile pentru copil sau la locul unde va locui. Discutăm separat aceste aspecte și programul pe care copilul îl va avea cu fiecare părinte."
    },
    {
     "q": "Ce acte sunt necesare pentru a începe un divorț?",
-    "a": "În general: certificatul de căsătorie, certificatele de naștere ale copiilor minori și actele de identitate. În funcție de cererile formulate pot fi necesare și alte documente — vă ghidăm pas cu pas la prima întâlnire."
+    "a": "Pentru prima întâlnire, adu actul de identitate, certificatul de căsătorie și, dacă ai copii minori, certificatele lor de naștere. Îți spunem ce alte acte ar fi utile în cazul tău."
    }
   ]
  },
@@ -75,59 +68,61 @@
   "title": "Imigrări",
   "blocks": [
    {
+    "type": "p",
+    "text": "Lucrăm cu angajatori și cu cetățeni străini. Pregătim dosare pentru angajare, ședere în România și reîntregirea familiei."
+   },
+   {
     "type": "h2",
-    "text": "Servicii de imigrare"
+    "text": "Dacă angajezi un cetățean străin"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Pregătește datele firmei și oferta de muncă, cu postul, salariul și durata angajării.",
+     "Spune-ne dacă persoana se află deja în România și dacă schimbă angajatorul. Verificăm ce aviz este necesar în situația ei."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Dacă soliciți drept de ședere"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Adu pașaportul, viza sau permisul pe care îl ai și orice comunicare primită de la autorități.",
+     "Notează data expirării documentelor. În funcție de motivul șederii, pregătește contractul de muncă ori actele de familie."
+    ]
    },
    {
     "type": "p",
-    "text": "Consultanță juridică în materie de imigrări"
+    "text": "Putem discuta și despre reîntregirea familiei sau despre invitațiile pentru vizite, turism ori afaceri."
    },
    {
     "type": "p",
-    "text": "Asistarea / reprezentarea clientului în procedura de obținere a avizului de angajare sau detașare pentru lucrători străini — consultanță juridică, întocmirea dosarului pentru obținerea avizului, obținerea documentelor necesare de la alte autorități române, programarea online a cererii pe portalul Inspectoratului pentru Imigrări, reprezentarea clientului în fața Inspectoratului pentru Imigrări pentru înregistrarea cererii, eliberarea avizului"
-   },
-   {
-    "type": "p",
-    "text": "Asistarea clientului în procedura de obținere a permisului de muncă — consultanță juridică, întocmirea dosarului pentru obținerea permisului, programarea online a cererii pe portalul Inspectoratului pentru Imigrări, asistarea în fața Inspectoratului pentru Imigrări pentru înregistrarea cererii"
-   },
-   {
-    "type": "p",
-    "text": "Asistarea / reprezentarea clientului în procedura de schimbare a angajatorului"
-   },
-   {
-    "type": "p",
-    "text": "Asistarea clientului în procedura de obținere a permisului de ședere pentru reîntregirea familiei — consultanță juridică, întocmirea dosarului pentru obținerea permisului, programarea online a cererii pe portalul Inspectoratului pentru Imigrări, asistarea în fața Inspectoratului pentru Imigrări pentru înregistrarea cererii"
-   },
-   {
-    "type": "p",
-    "text": "Asistarea / reprezentarea clientului în procedura de obținere a unei invitații pentru cetățeni străini în scop de vizită, turism sau afaceri"
+    "text": "Verificăm actele, facem programarea online și te asistăm la depunerea cererii la Inspectoratul General pentru Imigrări."
    }
   ],
   "faq": [
    {
     "q": "Ce documente sunt necesare pentru un permis de ședere în România?",
-    "a": "Documentele diferă în funcție de scopul șederii: angajare, studii, reîntregirea familiei sau activități comerciale. În general sunt necesare pașaportul, viza de lungă ședere, dovada locuinței și a mijloacelor de întreținere, plus documentele specifice scopului. Vă ajutăm să pregătiți dosarul complet pentru Inspectoratul General pentru Imigrări."
+    "a": "Lista depinde de motivul șederii. Spune-ne dacă vii pentru muncă, studii, reîntregirea familiei sau afaceri și ce documente ai deja. Verificăm împreună ce mai lipsește din dosar."
    },
    {
     "q": "Cum obțin un permis de muncă pentru un angajat străin?",
-    "a": "Angajatorul solicită mai întâi avizul de angajare de la Inspectoratul General pentru Imigrări, apoi angajatul obține viza de lungă ședere pentru angajare și, după intrarea în țară, permisul unic. Asistăm atât angajatorii, cât și angajații pe tot parcursul procedurii."
+    "a": "Începem prin a verifica situația angajatului și tipul de aviz necesar. Putem pregăti cererea angajatorului și documentele angajatului pentru etapele următoare."
    },
    {
     "q": "Pot obține cetățenia română?",
-    "a": "Cetățenia română se poate obține, în condițiile legii, prin acordare — după o perioadă de ședere legală și continuă — sau prin redobândire, pentru foștii cetățeni și descendenții acestora. Condițiile includ cunoașterea limbii române și lipsa antecedentelor penale. Evaluăm situația dumneavoastră și vă asistăm în procedură."
+    "a": "Pentru a vedea dacă poți cere acordarea sau redobândirea cetățeniei, discutăm despre istoricul șederii tale în România și despre actele pe care le ai privind cetățenia ta și a familiei."
    }
   ]
  },
- "avocat-drept-civil-harlau": {
+ "civil": {
   "title": "Drept civil",
   "blocks": [
    {
     "type": "p",
-    "text": "Cel mai vast domeniu din știința Dreptului, problematicile de drept civil sunt omniprezente în viața de zi cu zi a societății civile, fiind supuse unei vaste reglementări legislative."
-   },
-   {
-    "type": "p",
-    "text": "Cabinetul nostru oferă reprezentare în fața instanțelor de judecată pentru probleme civile litigioase, indiferent de natura sau amploarea acestora."
+    "text": "Ai o neînțelegere legată de un teren, o moștenire sau un contract? Putem verifica actele și te putem reprezenta în instanță."
    },
    {
     "type": "h2",
@@ -172,66 +167,62 @@
    },
    {
     "type": "h2",
-    "text": "Reprezentare în instanță"
+    "text": "Dacă problema ține de locul de muncă"
    },
    {
     "type": "p",
-    "text": "Vă putem reprezenta în fața oricărei instanțe de judecată pentru probleme civile, indiferent de natura sau amploarea acestora."
+    "text": "Pentru salarii restante, notează lunile în care ai primit mai puțin decât prevedea contractul și păstrează extrasele de cont. Dacă ai primit o decizie de concediere, păstrează și dovada datei la care ai primit-o. Litigiile de muncă au reguli și termene proprii."
    }
   ],
   "faq": [
    {
     "q": "Ce tipuri de cauze civile preluați?",
-    "a": "Reprezentăm clienți în litigii privind proprietatea, succesiunile, obligațiile contractuale și delictuale, evacuări, partaje și recuperări de creanțe — indiferent de natura sau amploarea cauzei."
+    "a": "Ne ocupăm de litigii privind terenuri și case, moșteniri, partaje, evacuări, contracte și recuperarea sumelor datorate."
    },
    {
     "q": "Cum se stabilește onorariul?",
-    "a": "Onorariul se stabilește transparent, la prima consultație, în funcție de complexitatea cauzei și de volumul de muncă estimat. Orice cost suplimentar se discută întotdeauna în prealabil."
+    "a": "La prima consultație discutăm cât de mult este de lucru și ce onorariu presupune dosarul. Dacă apar costuri suplimentare, le discutăm înainte."
    },
    {
     "q": "Cât durează un proces civil?",
-    "a": "Durata variază semnificativ în funcție de instanță, de complexitatea probelor și de eventualele căi de atac — de la câteva luni la câțiva ani. După analiza dosarului vă putem oferi o estimare realistă."
+    "a": "Durata depinde de instanță, de probe și de eventualele căi de atac. De exemplu, o expertiză pentru stabilirea limitei dintre două terenuri poate prelungi procesul."
    }
   ]
  },
- "avocat-drept-penal-harlau": {
+ "penal": {
   "title": "Drept penal",
   "blocks": [
    {
     "type": "p",
-    "text": "Situația economică actuală, raportată la dificultățile nivelului de trai, conjugată cu o legislație permisivă în domeniu dar și cu alți factori auxiliari subiectivi, formează din dreptul penal o problematică complexă care trebuie tratată în toate cazurile cu maximă seriozitate dar și severitate."
-   },
-   {
-    "type": "p",
-    "text": "Înmulțirea și diversificarea faptelor infracționale incumbă nevoia de celeritate în prevenirea dar mai ales în combaterea lor, aspect ce duce uneori la săvârșirea de abateri grave din partea organelor de cercetare penală sau instanțe, care dacă nu sunt depistate și înlăturate la timp printr-o atentă analiză efectuată printr-o apărare calificată, pot duce la apariția unor grave erori judiciare."
+    "text": "Dacă ai primit o citație, spune-ne cine te cheamă, în ce calitate și la ce dată. Oferim asistență la audieri și reprezentare în instanță."
    },
    {
     "type": "h2",
-    "text": "Servicii juridice în materie penală"
+    "text": "Cum te putem ajuta"
    },
    {
     "type": "ul",
     "items": [
-     "Consultanță juridică în materie penală cu privire la fapte ce intră sub incidența legii penale și a regimului lor sancționator",
-     "Redactarea plângerilor penale, pregătirea dosarelor, răspunsuri la solicitările organelor de cercetare penală și reprezentarea intereselor clientului în fața organelor de cercetare penală",
-     "Asistare / reprezentare în fața organelor de anchetă (poliție și procuratură) în faza de urmărire penală",
-     "Asistare / reprezentare în faza de judecată în cauze penale indiferent de natura infracțiunii",
-     "Asistare în faza de executare a pedepsei — contestații la executare, transferuri din penitenciare, acțiuni de suspendare a executării pedepsei sau liberare provizorie"
+     "Discuții despre fapta cercetată și posibilele consecințe",
+     "Redactarea plângerilor penale și a răspunsurilor la solicitările organelor de anchetă",
+     "Asistență la poliție și la parchet",
+     "Asistență și reprezentare în instanță",
+     "Contestații la executare, cereri de suspendare a executării pedepsei și transferuri între penitenciare"
     ]
    }
   ],
   "faq": [
    {
     "q": "Când ar trebui să contactez un avocat într-un dosar penal?",
-    "a": "Cât mai devreme posibil — ideal înainte de prima audiere. Asistența unui avocat încă din faza de urmărire penală vă protejează drepturile și poate influența decisiv cursul dosarului."
+    "a": "Dacă ai primit o citație, ne poți contacta înainte de prima audiere. Vom avea timp să citim citația și să discutăm întrebările tale."
    },
    {
     "q": "Ce drepturi am dacă sunt chemat la audieri?",
-    "a": "Aveți dreptul de a fi asistat de un avocat, dreptul de a nu da declarații împotriva propriei persoane și dreptul de a consulta dosarul, în condițiile legii. Vă recomandăm să nu dați declarații înainte de a discuta cu un avocat."
+    "a": "Drepturile depind de calitatea în care ești audiat. Verifică dacă pe citație scrie martor, suspect sau inculpat. Îți putem explica ce presupune audierea în fiecare caz."
    },
    {
     "q": "Asigurați apărarea și în faza de judecată?",
-    "a": "Da. Asigurăm asistență și reprezentare pe tot parcursul procesului penal: urmărire penală, camera preliminară, judecata în fond și căile de atac."
+    "a": "Da. Oferim asistență în cursul urmăririi penale, în camera preliminară, la judecata în fond și în căile de atac."
    }
   ]
  },
@@ -239,38 +230,27 @@
   "title": "Drept bancar și fiscal",
   "blocks": [
    {
+    "type": "p",
+    "text": "Verificăm clauze din contracte de credit, analizăm decizii de impunere și reprezentăm clienți în litigii cu bănci, asigurători și autorități fiscale."
+   },
+   {
     "type": "h2",
-    "text": "1. Drept bancar"
-   },
-   {
-    "type": "p",
-    "text": "Cabinetul nostru conștientizează rolul extrem de important pe care îl are finanțarea pentru orice societate și pentru economie în ansamblu. De asemenea, apreciem că dreptul bancar este o ramură complexă și tehnică, dar în același timp un domeniu dinamic, în continuă schimbare care oferă în fiecare zi noi și noi provocări pentru practicieni. În consecință, suntem pregătiți să oferim soluții de actualitate în materie financiar-bancară pentru a răspunde prompt și eficient nevoilor clienților noștri."
-   },
-   {
-    "type": "p",
-    "text": "Oferim soluții legale inovatoare, adaptate specificului dreptului bancar, dintr-o dublă perspectivă (juridică și economică), cu privire la o gamă variată de probleme, cum ar fi:"
+    "text": "Credite și contracte bancare",
+    "id": "credite"
    },
    {
     "type": "ul",
     "items": [
-     "Redactarea, încheierea, modificarea, executarea, încetarea, rezilierea/rezoluțiunea sau orice alte aspecte legate de contractele bancare (contractul de credit, contractul de card bancar, depozitul bancar de fonduri, contractul pentru operațiuni în contul curent de disponibilități, contractul de închiriere a casetelor de valori etc.)",
-     "Consultanță, asistență și reprezentare în litigii privind aspecte legate de garanții mobiliare și imobiliare, precum și alte forme specifice de garantare bancară (ipotecă, gaj, fideiusiune, scrisoare de garanție, scrisoare de confort etc.)",
-     "Consultanță în obținerea documentației necesare în vederea obținerii unui credit sau împrumut bancar, inclusiv consiliere în materia tranzacțiilor internaționale (credite sindicalizate, finanțare transfrontalieră etc.), precum și consiliere economico-juridică în materia finanțării și refinanțării",
-     "Reprezentare, asistență și consultanță juridică în ce privește clauzele abuzive",
-     "Reprezentare, asistență și consultanță juridică de specialitate pentru consumatorii de credite și alte produse bancare în litigii cu instituțiile de credit"
+     "Redactarea și verificarea contractelor de credit, card, depozit și cont curent",
+     "Litigii privind ipoteci, gajuri, fideiusiuni și alte garanții bancare",
+     "Documentație pentru credite, refinanțări, credite sindicalizate și finanțări internaționale",
+     "Analiza clauzelor abuzive și reprezentarea consumatorilor în litigii cu băncile"
     ]
    },
    {
     "type": "h2",
-    "text": "2. Dreptul asigurărilor"
-   },
-   {
-    "type": "p",
-    "text": "Trăim într-un mediu caracterizat prin incertitudine în care suntem expuși zilnic la mai multe forme de risc. În acest context s-a dezvoltat ramura juridică specializată a dreptului asigurărilor care, în ultima perioadă, ridică probleme complexe de reglementare și interpretare."
-   },
-   {
-    "type": "p",
-    "text": "Cabinetul utilizează cunoștințele multidisciplinare și experiența acumulată în domeniile economic și juridic pentru a veni în sprijinul celor care au nevoie de consultanță, asistență sau reprezentanță juridică de specialitate în materia dreptului asigurărilor."
+    "text": "Asigurări",
+    "id": "asigurari"
    },
    {
     "type": "ul",
@@ -283,128 +263,143 @@
    },
    {
     "type": "h2",
-    "text": "3. Drept administrativ și fiscal"
+    "text": "Contencios administrativ și fiscal",
+    "id": "contencios"
    },
    {
     "type": "p",
-    "text": "Cabinetul nostru consideră că pentru realizarea unei întreprinderi de succes sunt întotdeauna necesare cunoștințe de drept administrativ și fiscal. Totuși, reglementările în această materie se caracterizează printr-o efervescență sporită prin comparație cu restul legislației. Prin urmare, pentru a fi permanent conectați la noile realități în domeniu este necesară o continuă actualizare, aprofundare și completare a cunoștințelor."
+    "text": "O primărie ți-a refuzat o autorizație? Adu cererea, numărul de înregistrare și răspunsul primit. Dacă încă aștepți un răspuns, notează data depunerii și eventualele completări. Verificăm dacă trebuie făcută o plângere prealabilă."
    },
    {
     "type": "p",
-    "text": "Suntem pregătiți să oferim soluții ingenioase, adaptate specificului afacerii clienților noștri, atât din perspectivă juridică, cât și economică (implicit și contabilă), pentru a răspunde în mod eficient nevoilor dumneavoastră."
+    "text": "Pentru o decizie de impunere, avem nevoie și de dovada comunicării. Contestația fiscală urmează o procedură distinctă."
    },
    {
     "type": "ul",
     "items": [
-     "Consultanță fiscală de specialitate în materia impozitului pe profit, impozitului pe venit, taxei pe valoarea adăugată, accizelor, taxelor și tarifelor vamale, impozitelor și taxelor locale, contribuțiilor la sistemul public de asigurări sociale, precum și cu privire la orice taxă sau impozit prevăzut de legislația în vigoare",
-     "Consultanță și asistență în vederea înregistrării fiscale și asistență fiscală de specialitate în timpul controalelor efectuate de autorități fiscale",
-     "Consultanță fiscală privind evitarea dublei impuneri precum și reprezentanță în relația cu autorități fiscale",
-     "Asistență și reprezentare în litigiile în materia contenciosului administrativ și fiscal",
-     "Consultanță, asistență și reprezentare în orice problemă legată de fiscalitate",
-     "Încheierea de contracte administrative, inclusiv de achiziții publice, precum și alte aspecte civile și comerciale în dreptul administrativ"
-    ]
-   },
-   {
-    "type": "h2",
-    "text": "4. Piețe de capital"
-   },
-   {
-    "type": "p",
-    "text": "Piața de capital constituie un domeniu extrem de dinamic, tehnic și complex."
-   },
-   {
-    "type": "p",
-    "text": "Printr-o pregătire multidisciplinară și interdisciplinară, ne permitem abordarea din perspectivă juridico-financiară a problemelor care pot apărea pe piețele de capital românești sau din străinătate."
-   },
-   {
-    "type": "ul",
-    "items": [
-     "Tranzacții și operațiuni locale și internaționale cu valori mobiliare, contracte futures, contracte forward, instrumente derivate și alte instrumente și produse financiare",
-     "Oferte publice, listări sau delistări ale societăților pe piețele reglementate",
-     "Redactarea, încheierea, modificarea sau încetarea contractelor de brokeraj, de administrare de fonduri etc.",
-     "Elaborarea, modificarea sau interpretarea regulamentelor și procedurilor interne ale burselor, Autorității de Supraveghere Financiară (ASF), societăților de servicii de investiții financiare (SSIF) și ale celorlalte organisme sau autorități care acționează pe piața de capital",
-     "Litigii în materia dreptului piețelor de capital"
+     "Impozite, TVA, accize, taxe vamale, taxe locale și contribuții sociale",
+     "Înregistrare fiscală, controale și probleme de dublă impunere",
+     "Reprezentare în relația cu autoritățile și în litigii administrative și fiscale",
+     "Contracte administrative și achiziții publice"
     ]
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Mi-a crescut rata. Ce acte să aduc?",
+    "a": "Adu contractul, actele adiționale și graficele de rambursare de dinainte și de după modificare. Dacă banca ți-a explicat schimbarea în scris, adu și răspunsul."
+   },
+   {
+    "q": "Asigurătorul a refuzat plata. De unde încep?",
+    "a": "Păstrează refuzul motivat, polița și condițiile de asigurare. Comparăm motivul invocat cu riscurile și excluderile din contract."
+   },
+   {
+    "q": "Am primit decizia fiscală online. Ce salvez?",
+    "a": "Descarcă decizia cu toate anexele și păstrează informațiile despre comunicarea ei în platformă. Data emiterii și data comunicării pot fi diferite."
+   }
+  ]
  },
  "executari-silite": {
   "title": "Executări silite",
   "blocks": [
    {
     "type": "p",
-    "text": "Obținerea unei hotărâri judecătorești definitive nu reprezintă în toate situațiile finalizarea problemelor juridice. Nu de puține ori, debitorii ignoră hotărârea judecătorească așteptând ori trecerea timpului pentru intervenirea prescripției ori nu se supun hotărârii judecătorești datorită relei voințe."
-   },
-   {
-    "type": "p",
-    "text": "În aceste situații singura cale de executare silită a hotărârilor judecătorești o reprezintă Birourile de Executori Judecătorești iar Cabinetul nostru de Avocatură vă poate sprijini în procesul de executare silită, prin activități specifice acestei faze."
-   },
-   {
-    "type": "p",
-    "text": "Nu dați curs numeroaselor anunțuri prin care o serie de diletanți vă promit recuperarea creanțelor cu costuri zero sau plătibile doar în caz de succes. Orice demers juridic implică taxe juridice și onorarii care trebuiesc plătite cel puțin parte în avans; toate sumele vor fi suportate și recuperate în final de la debitor."
+    "text": "Dacă ai primit o somație sau ți s-a pus poprire pe cont, putem verifica actele de executare. Dacă ai de recuperat o sumă de bani, discutăm ce demersuri poți face și cât costă."
    },
    {
     "type": "h2",
-    "text": "Servicii juridice oferite"
+    "text": "Dacă ți s-a pus poprire"
    },
    {
     "type": "ul",
     "items": [
-     "Notificări / somații privind anunțarea începerii executării silite",
-     "Întocmirea formelor de solicitare a începerii executării silite",
-     "Asistarea / reprezentarea în cadrul Birourilor de Executori Judecătorești",
-     "Asistare / reprezentare în instanțe privind litigii execuționale",
-     "Recuperări de creanțe",
-     "Primirea în depozit de fonduri financiare și bunuri"
+     "Păstrează notificarea băncii sau a angajatorului și actele de la executor, inclusiv plicurile.",
+     "Notează când ai aflat de poprire și ce sume ți s-au reținut."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Dacă ai de recuperat bani"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Adu hotărârea sau înscrisul pe care se bazează datoria.",
+     "Pregătește calculul restului de plată și dovezile sumelor primite."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Servicii juridice"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Notificări și somații de plată",
+     "Cereri de executare silită",
+     "Asistență în relația cu executorul judecătoresc",
+     "Contestații la executare și reprezentare în instanță",
+     "Recuperarea creanțelor",
+     "Primirea în depozit a sumelor de bani și a bunurilor"
     ]
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Banca mi-a blocat contul și nu am primit actele. Ce fac?",
+    "a": "Cere băncii numele executorului și numărul dosarului. Solicită actele de la executor și cere sfatul unui avocat cât mai repede, chiar dacă încă nu ai toate copiile."
+   },
+   {
+    "q": "Am plătit deja o parte din datorie. Cum dovedesc asta?",
+    "a": "Păstrează chitanțele și extrasele bancare cu data, beneficiarul și explicația plății. Le putem compara cu suma cerută în dosar."
+   },
+   {
+    "q": "Pot merge direct la executor cu o factură?",
+    "a": "Depinde de documentele pe care le ai. Verificăm dacă ai un titlu executoriu sau dacă trebuie să te adresezi mai întâi instanței."
+   }
+  ]
  },
  "amenzi-contraventii": {
   "title": "Amenzi / Contravenții",
   "blocks": [
    {
     "type": "p",
-    "text": "Aria sancțiunilor prin amenzi (contravențiile) este foarte vastă în legislația actuală a țării noastre, fiind privită ca o corijare de la abaterea normei sociale fără a avea gravitatea unei sancțiuni de ordin penal, însă fiind reglementate și urmărite mai drastic decât daunele din legislația civilă."
-   },
-   {
-    "type": "p",
-    "text": "Practic fiecare domeniu reglementat prin legislație are un capitol dedicat sancțiunilor în caz de abatere de la norma sa, aspect realizat prin stabilire de amenzi."
-   },
-   {
-    "type": "p",
-    "text": "Cu toate acestea reglementarea juridică a măsurii în sine, a drepturilor și obligațiilor persoanei sancționate contravențional pot fi rezumate printr-un singur act juridic — O.G. nr. 2/2001 care prevede reguli generale după care se poate contesta o amendă contravențională (diferit de amenzile penale)."
+    "text": "Ai primit o amendă și vrei să o contești? Ne uităm la procesul-verbal, la data când l-ai primit și la dovezile pe care le ai."
    },
    {
     "type": "h2",
-    "text": "Servicii oferite"
-   },
-   {
-    "type": "p",
-    "text": "Ținând seama atât de practica neunitară și aspectele controversate din practica judiciară, cât și de poziția Curții Europene a Drepturilor Omului referitoare la aplicarea, în materie contravențională, a principiilor de procedură penală care protejează drepturi fundamentale ale persoanei, regimul juridic al contravențiilor reprezintă o arie atent analizată de Cabinetul nostru de avocatură, oferind în acest sens:"
+    "text": "Cum te putem ajuta"
    },
    {
     "type": "ul",
     "items": [
-     "Consultanță în prevenția abaterilor contravenționale",
-     "Asistare în fața instanțelor competente cu privire la plângerile contravenționale ce fac obiectul litigiilor contravenționale"
+     "Verificarea sancțiunii și a termenului de contestare",
+     "Pregătirea plângerii contravenționale și reprezentarea în instanță",
+     "Consultanță pentru prevenirea abaterilor contravenționale"
     ]
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Ce aduc pentru o amendă rutieră?",
+    "a": "Adu procesul-verbal complet, plicul dacă a venit prin poștă, fotografiile și, dacă există, înregistrarea originală de pe camera de bord."
+   },
+   {
+    "q": "Mi s-a reținut permisul. Mai pot conduce?",
+    "a": "Verifică dacă dovada înlocuitoare îți dă drept de circulație și până când. Dacă nu ai un drept valabil, nu conduce."
+   },
+   {
+    "q": "Ce fac dacă am primit amenda prin poștă?",
+    "a": "Păstrează plicul și dovada primirii. Notează ziua în care ai primit actul și verifică imediat termenul pentru plângere."
+   }
+  ]
  },
  "proprietate-intelectuala": {
   "title": "Proprietate intelectuală",
   "blocks": [
    {
     "type": "p",
-    "text": "Deținătorul proprietății intelectuale poate controla și trebuie răsplătit pentru uzul acesteia, și acest fapt încurajează inovația și creativitatea spre beneficiul umanității."
-   },
-   {
-    "type": "p",
-    "text": "Proprietatea intelectuală include produse, acțiuni sau procese pe care le-ați creat și care vă oferă un avantaj competitiv."
+    "text": "Vrei să înregistrezi o marcă sau cineva îți folosește creația fără acord? Putem discuta ce drepturi ai și cum le poți proteja."
    },
    {
     "type": "h2",
@@ -413,84 +408,69 @@
    {
     "type": "ul",
     "items": [
-     "Proprietatea industrială — invenții (brevete), mărci înregistrate, desene industriale, noi varietăți de plante și indicații de origine geografică",
-     "Opere artistice protejate de drepturile de autor — lucrări literare și artistice originale, muzică, programe de radio și televiziune, software, baze de date, proiecte arhitecturale, creații publicitare și de multimedia",
-     "Strategii comerciale — secrete comerciale, know-how, acorduri de confidențialitate, producție rapidă"
+     "Mărci, invenții, desene industriale și indicații geografice",
+     "Opere literare, muzică, programe informatice, proiecte de arhitectură și creații publicitare",
+     "Secrete comerciale și acorduri de confidențialitate"
     ]
    },
    {
     "type": "h2",
-    "text": "Cum vă puteți proteja drepturile"
+    "text": "Înregistrarea unei mărci la OSIM"
    },
    {
     "type": "p",
-    "text": "Vă puteți proteja proprietatea intelectuală cu ajutorul drepturilor stabilite de Organizația Mondială a Proprietății Intelectuale (OMPI). Forma de protecție depinde de tipul de proprietate intelectuală:"
-   },
-   {
-    "type": "ul",
-    "items": [
-     "Brevetele — vă permit să împiedicați părți terțe să fabrice, să utilizeze sau să vândă invenția dumneavoastră pe o anumită perioadă de timp, în funcție de tipul de invenție",
-     "Mărcile înregistrate — protejează numele produsului, împiedicând alte companii să vândă un produs cu aceeași denumire",
-     "Drepturile de autor — vă permit să controlați producția, distribuția, difuzarea sau reprezentarea publică a operei dumneavoastră. Drepturile de autor se acordă automat, fără să fie necesară înregistrarea oficială. Puteți folosi imediat simbolul drepturilor de autor (©)"
-    ]
+    "text": "Pornim de la numele sau sigla pe care vrei să o protejezi și de la produsele ori serviciile pentru care o folosești. Pe baza lor pregătim cererea pentru Oficiul de Stat pentru Invenții și Mărci (OSIM)."
    },
    {
     "type": "h2",
-    "text": "Contrafacerea și pirateria"
+    "text": "Folosirea unei creații fără acord"
    },
    {
     "type": "p",
-    "text": "Contrafacerea (imitarea frauduloasă a unui produs de marcă) și pirateria (copierea neautorizată a unui produs protejat de drepturile de proprietate intelectuală) au atins proporții alarmante. Ele au implicații majore asupra inovației, creșterii, ocupării forței de muncă, siguranței și sănătății consumatorilor."
-   },
-   {
-    "type": "p",
-    "text": "În funcție de legislația națională și de țara de proveniență a bunurilor contrafăcute, autoritățile la care trebuie să apelați sunt autoritățile vamale, organismele de supraveghere a pieței (inspectoratele comerciale), poliția sau oficiile de brevete și mărci."
-   },
-   {
-    "type": "h2",
-    "text": "Servicii oferite"
-   },
-   {
-    "type": "ul",
-    "items": [
-     "Consultanță în identificarea și posibilitatea de a pretinde drepturi de pe urma creațiilor realizate",
-     "Întocmirea documentației necesare fiecărei etape necesare la O.S.I.M. cu privire la drepturile de proprietate intelectuală",
-     "Protejarea (înregistrare, modificare) și urmărirea respectării dreptului protejat"
-    ]
+    "text": "Dacă o fotografie sau un text apare pe alt site, verificăm cine deține drepturile, ce utilizări au fost permise prin contract și ce poți cere celui care a publicat materialul."
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Ce pregătesc înainte de a depune cererea pentru marcă?",
+    "a": "Trimite denumirea exactă, sigla dacă este cazul și câteva exemple de produse sau servicii pe care le vei vinde sub acea marcă."
+   },
+   {
+    "q": "Cum păstrez dovada că mi-a fost copiată fotografia?",
+    "a": "Salvează adresa paginii, capturi cu data și fișierul original. Păstrează și conversațiile despre folosirea imaginii."
+   },
+   {
+    "q": "Am plătit pentru un logo. Îl pot modifica?",
+    "a": "Trebuie văzut ce ați convenit despre modificări și utilizare. Adu oferta acceptată, contractul și corespondența cu autorul."
+   }
+  ]
  },
  "accidente-auto-daune": {
   "title": "Accidente auto / Daune",
   "blocks": [
    {
     "type": "p",
-    "text": "Dacă ați fost implicat într-un accident grav, probabil vă simțiți copleșiți. S-ar putea să nu știți ce să faceți. Vă putem ajuta să înțelegeți opțiunile și să stabiliți pașii următori. Avem experiență în ajutarea clienților implicați în accidente cu prejudicii conexe."
+    "text": "După un accident rutier, putem verifica dosarul de daună și oferta de despăgubire pe care ai primit-o de la asigurător."
    },
    {
     "type": "h2",
-    "text": "Despăgubiri și drepturi"
-   },
-   {
-    "type": "p",
-    "text": "Persoanele implicate într-un accident rutier din vina altuia pot obține despăgubiri în vederea acoperirii prejudiciului material și moral suferit."
-   },
-   {
-    "type": "p",
-    "text": "Despăgubirile sunt disponibile chiar dacă:"
+    "text": "Ce aduci la prima discuție"
    },
    {
     "type": "ul",
     "items": [
-     "Autoturismul nu avea asigurare RCA sau CASCO",
-     "Autorul accidentului a părăsit locul faptei",
-     "Prejudiciile sunt doar materiale (avarierea vehiculului)"
+     "Constatarea amiabilă sau actele de la poliție, fotografiile și datele dosarului de daună.",
+     "Dacă mașina a fost avariată, adu devizul service-ului și oferta asigurătorului. Putem vedea, de exemplu, ce reparații lipsesc din ofertă.",
+     "Dacă ai fost rănit, adu documentele medicale, recomandările de recuperare și chitanțele pentru tratament sau transport."
     ]
    },
    {
+    "type": "h2",
+    "text": "Despăgubiri pentru pagube materiale și daune morale"
+   },
+   {
     "type": "p",
-    "text": "În cazul în care autovehiculul nu avea asigurare, B.A.A.R. plătește din Fondul de Protecție a Victimelor Străzii. Despăgubirile acoperă prejudicii materiale și morale, inclusiv pentru pierderi în caz de deces."
+    "text": "Spune-ne ce s-a întâmplat, ce pagube ai suferit și ce răspuns ai primit până acum. Putem analiza și situațiile în care celălalt șofer a plecat de la locul accidentului sau nu avea asigurare RCA."
    },
    {
     "type": "h2",
@@ -499,106 +479,118 @@
    {
     "type": "ul",
     "items": [
-     "Redactare plângeri și cereri în fața instanțelor civile",
-     "Asistare în fața organelor de cercetare penală",
-     "Colaborare cu experți în reconstrucție accidente",
-     "Negociere cu societățile de asigurări",
-     "Recuperare efectivă a sumelor prin executori judecătorești"
+     "Redactarea plângerilor și cererilor în instanță",
+     "Asistență în cursul cercetării penale",
+     "Colaborare cu experți în reconstituirea accidentelor",
+     "Negociere cu asigurătorii",
+     "Recuperarea sumelor prin executare silită"
     ]
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Oferta nu acoperă reparația. Ce pot verifica?",
+    "a": "Compară piesele, orele de manoperă și tarifele din ofertă cu devizul service-ului. Cere asigurătorului explicații în scris pentru diferențe."
+   },
+   {
+    "q": "Sunt încă în tratament. Aștept până termin?",
+    "a": "Poți cere o consultație acum. Păstrează pe parcurs documentele de la controale și dovezile cheltuielilor."
+   },
+   {
+    "q": "Am lipsit de la lucru după accident. Cum arăt ce venit am pierdut?",
+    "a": "Pregătește concediile medicale, adeverințele de venit și documentele privind sumele încasate în acea perioadă."
+   }
+  ]
  },
  "contracte": {
   "title": "Contracte",
   "blocks": [
    {
     "type": "p",
-    "text": "Încheierea unui contract — obligații și drepturi reciproce ale părților cu valoare de lege — reprezintă poate cel mai banal act pe care oamenii îl semnează în societate."
-   },
-   {
-    "type": "p",
-    "text": "Un contract este definit ca fiind „acordul între două sau mai multe persoane cu intenția de a constitui, modifica sau stinge un raport juridic”."
-   },
-   {
-    "type": "p",
-    "text": "De aici o serie de efecte juridice care odată negociate și acceptate de către părți ajung să capete valoare de lege pentru ele, putând să ajungă a fi consfințite de o instanță de judecată sau chiar puse direct în executare silită de către un executor judecătoresc dacă nu se respectă de bunăvoie."
-   },
-   {
-    "type": "p",
-    "text": "Iată de ce la încheierea unor astfel de contracte, ce în general afectează nu doar partea subiectivă a vieții sociale dar în cele mai multe cazuri chiar partea financiară a părților semnatare, prezența unui avocat este nu doar recomandată dar considerăm noi chiar indispensabilă pentru explicarea și garantarea drepturilor/obligațiilor dar și pentru transpunerea voinței reale a părților în cuprinsul unui act."
+    "text": "Înainte să semnezi, putem verifica termenele de plată, penalitățile și condițiile în care poți înceta contractul. Redactăm și negociem contracte civile și comerciale."
    },
    {
     "type": "h2",
-    "text": "Atestarea avocațială"
-   },
-   {
-    "type": "p",
-    "text": "În plus, posibilitatea ca avocatul să ateste actul încheiat certificând astfel identitatea părților, conținutul actului și data certă a semnării acestuia, face ca respectivul contract să capete puteri asemănătoare cu cele ale unui act autentificat de birourile notariale."
-   },
-   {
-    "type": "h2",
-    "text": "Servicii oferite"
+    "text": "Redactarea și verificarea actelor"
    },
    {
     "type": "ul",
     "items": [
-     "Întocmire, redactare contracte și alte acte juridice solicitate de client",
-     "Modele de contracte cu clauze prestabilite în funcție de nevoile clientului",
-     "Atestări de acte juridice oferind valoare juridică sporită prin: identificare părți semnatare, certificare conținut act, acordare de dată certă act"
+     "Redactarea contractelor și a actelor adiționale",
+     "Adaptarea unui model de contract la ce ai convenit cu cealaltă parte",
+     "Atestarea identității părților, a conținutului și a datei actului, în condițiile legii",
+     "Reprezentare în litigii privind respectarea contractului"
     ]
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Ce verific înainte să închiriez o locuință?",
+    "a": "Uită-te la condițiile de restituire a garanției, cine plătește reparațiile și cum se poate încheia contractul înainte de termen. Notează starea locuinței la predare."
+   },
+   {
+    "q": "Ce ar trebui să scrie în contractul cu echipa care îmi renovează casa?",
+    "a": "Descrie lucrările, materialele, etapele de plată și felul în care verifici lucrarea. Stabiliți dinainte cum aprobați costurile suplimentare."
+   },
+   {
+    "q": "Am semnat deja și cealaltă parte întârzie. Ce aduc?",
+    "a": "Adu contractul cu anexele, dovezile de plată și mesajele despre predare. Verificăm ce termen ați stabilit și ce notificări ai trimis."
+   }
+  ]
  },
  "consultanta-negocieri-medieri": {
   "title": "Consultanță, negocieri, medieri",
   "blocks": [
    {
     "type": "p",
-    "text": "Oricine dorește rezolvarea unei probleme ivite, într-un timp cât mai repede posibil. Timpul implică efort și cheltuieli suplimentare. Deseori, pentru a evita ajungerea în fața instanțelor de judecată nu e nevoie decât de puțină bună-înțelegere."
-   },
-   {
-    "type": "p",
-    "text": "În acest sens, Cabinetul de Avocatură a avut în vedere întotdeauna ca punct de plecare în rezolvarea unei probleme, încercarea de a concilia părțile, de a ajunge la o rezolvare favorabilă prin negocieri."
+    "text": "Dacă vrei să eviți un proces, putem discuta ce ai accepta într-o negociere și cum s-ar putea consemna o înțelegere."
    },
    {
     "type": "h2",
-    "text": "Consultanță"
+    "text": "Consultația"
    },
    {
     "type": "p",
-    "text": "Este punctul de pornire în înțelegerea unei situații apărute, fiind primul pas al legăturii dintre avocat și client într-o problemă juridică. Prezentarea problemei juridice cu care se confruntă clientul precum și detaliile ivirii acesteia, dau posibilitatea avocatului să ofere un sfat pertinent și profesionist cu privire la posibilitățile de rezolvare."
+    "text": "Ne spui ce ai încercat până acum și ce ai vrea să obții. Analizăm actele și discutăm ce poți cere celeilalte părți."
    },
    {
     "type": "h2",
-    "text": "Mediere / Conciliere"
+    "text": "Negocierea"
    },
    {
     "type": "p",
-    "text": "În vederea soluționării în mod cât mai favorabil pentru părțile implicate într-un conflict juridic a neînțelegerilor apărute în derularea activităților, avocatul prin servicii specializate poate prezenta avantajele și dezavantajele poziției părților, urmând a-i sfătui în alegerea unei căi de mijloc."
+    "text": "Pregătim o propunere, discutăm răspunsul primit și redactăm clauzele asupra cărora ați căzut de acord."
    },
    {
     "type": "h2",
-    "text": "Negocieri"
+    "text": "Medierea și concilierea"
    },
    {
     "type": "p",
-    "text": "Între părțile care din diferite motive au ajuns într-un impas în rezolvarea situației apărute, avocatul poate oferi soluții acceptabile de ambele părți asupra situațiilor conflictuale considerate de nerezolvat."
+    "text": "Te putem asista în discuțiile cu cealaltă parte și putem verifica textul acordului înainte să îl semnezi."
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Pot veni la consultație fără cealaltă parte?",
+    "a": "Da. Putem discuta separat ce vrei să obții, ce ai accepta și care sunt punctele în care nu sunteți de acord."
+   },
+   {
+    "q": "Avocatul meu este și mediatorul discuției?",
+    "a": "Avocatul te sfătuiește în privința intereselor tale. Mediatorul este neutru și ajută ambele părți să discute."
+   },
+   {
+    "q": "Am primit o propunere de plată în rate. Ce verificăm?",
+    "a": "Verificăm suma totală, scadențele, cum se dovedește fiecare plată și ce se întâmplă dacă o rată întârzie."
+   }
+  ]
  },
  "societati-comerciale": {
   "title": "Societăți comerciale",
   "blocks": [
    {
     "type": "p",
-    "text": "Una din cele mai dinamice domenii din instituția Dreptului, poate dezvolta o gamă largă de activități având în vedere strânsa legătură cu latura economică a societății."
-   },
-   {
-    "type": "p",
-    "text": "Pornind de la consultanță și înființări / modificări societăți comerciale și până la reprezentarea acestora în cadrul litigiilor comerciale (între profesioniști), Cabinetul nostru de avocatură oferă servicii juridice pentru orice tip de societate indiferent de forma de organizare sau obiectul de activitate desfășurat."
+    "text": "Pregătim actele pentru înființarea unei firme, schimbarea sediului sau cesiunea părților sociale. Reprezentăm societăți și în litigii comerciale."
    },
    {
     "type": "h2",
@@ -607,55 +599,74 @@
    {
     "type": "ul",
     "items": [
-     "Consultanță (per serviciu sau pe bază de abonament) privind întreaga activitate juridică a unei societăți",
-     "Înființări societăți comerciale — întocmire acte necesare, depuneri de capital, acordare sedii sociale temporare în cadrul Cabinetului de avocatură, activități specifice în fața Registrului Comerțului",
-     "Modificări societate — întocmire, înregistrare modificare societate, cesiuni părți sociale, modificări sedii / puncte de lucru, avizări",
-     "Adunări generale ale asociaților / acționarilor — procedura de organizare, asistare, reprezentare pe bază de procură, înregistrare hotărâri, acțiuni în anularea hotărârilor, răspunderea administratorilor, convenții ale asociaților / acționarilor",
-     "Lichidări și dizolvări de societăți",
-     "Înființare / închidere de sucursale, filiale, puncte de lucru, reprezentanțe",
-     "Contracte comerciale — negocieri, redactări, inserări clauze în orice fel de contracte comerciale",
-     "Litigii comerciale — asistență / reprezentare în fața instanțelor de judecată la toate gradele de jurisdicție în probleme de drept comercial între societăți sau între persoane fizice și societăți"
+     "Consultanță punctuală sau pe bază de abonament",
+     "Înființarea societăților, depunerea capitalului și formalități la Registrul Comerțului",
+     "Modificarea actului constitutiv, a sediului și a punctelor de lucru",
+     "Organizarea adunărilor generale, reprezentarea asociaților și contestarea hotărârilor",
+     "Convenții între asociați și răspunderea administratorilor",
+     "Dizolvarea și lichidarea societăților",
+     "Deschiderea și închiderea filialelor și sucursalelor",
+     "Negocierea și redactarea contractelor comerciale",
+     "Reprezentarea în instanță în litigii cu alte firme sau persoane fizice"
     ]
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Ce trebuie să stabilim înainte să înființăm un SRL?",
+    "a": "Discutați ce activitate va avea firma, unde va fi sediul, ce aport are fiecare asociat și cine va administra societatea."
+   },
+   {
+    "q": "Mut sediul firmei. Ce acte pregătesc?",
+    "a": "Pregătește actul constitutiv actual și documentul care permite firmei să folosească noul spațiu. Verificăm ce hotărâre și ce modificări sunt necesare."
+   },
+   {
+    "q": "Un asociat vrea să își vândă părțile sociale. De unde pornim?",
+    "a": "Citim clauzele din actul constitutiv privind cesiunea și verificăm cine este cumpărătorul, ce preț ați convenit și cum se face plata."
+   }
+  ]
  },
  "asociatii-si-fundatii": {
   "title": "Asociații și fundații",
   "blocks": [
    {
     "type": "p",
-    "text": "Mulți se întreabă probabil de ce ar face cineva orice pentru altul, fără a avea un beneficiu propriu? E o întrebare firească ce ar putea avea un răspuns și mai firesc: pentru că te face să te simți om."
-   },
-   {
-    "type": "p",
-    "text": "Te face să simți că ceea ce faci tu, ceea ce dai tu, contează pentru alții, iar atunci când acei care beneficiază sunt oameni care au multă nevoie de ceea ce oferi, le vezi zâmbetul recunoscător."
-   },
-   {
-    "type": "p",
-    "text": "Astfel de fapte se pot face printr-un cadru organizat, legal, instituționalizat prin intermediul asociațiilor sau fundațiilor non-profit, cunoscute generic ca Organizațiile Non-Profit."
+    "text": "Vrei să înființezi o asociație sau o fundație? Putem discuta ce formă se potrivește proiectului tău și ce acte trebuie pregătite."
    },
    {
     "type": "h2",
-    "text": "Definiții"
+    "text": "Asociație sau fundație?"
    },
    {
     "type": "p",
-    "text": "Asociația este subiectul de drept constituit de trei sau mai multe persoane care pun în comun fără drept de restituire contribuția materială, cunoștințele sau aportul lor în muncă pentru realizarea unor activități în interes general."
+    "text": "Dacă mai mulți părinți vor să organizeze activități după școală și să ia decizii împreună, pot analiza varianta unei asociații. Contează cine poate deveni membru și cum se votează."
    },
    {
     "type": "p",
-    "text": "Fundația este subiectul de drept înființat de una sau mai multe persoane care constituie un patrimoniu afectat, în mod permanent și irevocabil, realizării unui scop de interes general."
+    "text": "Dacă o familie vrea să dedice un patrimoniu unui program de burse pe termen lung, poate analiza varianta unei fundații. Contează ce bunuri sunt disponibile și cum vor fi administrate."
    },
    {
     "type": "h2",
-    "text": "Servicii oferite"
+    "text": "Înființare și modificări"
    },
    {
     "type": "p",
-    "text": "Cabinetul oferă servicii juridice pentru înființarea asociațiilor sau fundațiilor și modificarea actelor constitutive, cu sprijin fiscal-contabil pentru conformitatea cu legislația în vigoare."
+    "text": "Pregătim statutul și actele de înființare. Pentru o organizație care funcționează deja, putem verifica hotărârile privind schimbarea sediului, a conducerii sau a statutului."
    }
   ],
-  "faq": []
+  "faq": [
+   {
+    "q": "Ce pregătim pentru prima întâlnire?",
+    "a": "Descrieți proiectul, cine îl inițiază, ce resurse aveți și unde ar urma să fie sediul. Dacă aveți deja un proiect de statut, aduceți-l."
+   },
+   {
+    "q": "Cum stabilim cine poate semna contractele organizației?",
+    "a": "Verificăm statutul și hotărârile de numire. Contează ce atribuții are fiecare persoană și dacă semnarea cere o aprobare prealabilă."
+   },
+   {
+    "q": "S-a schimbat conducerea. Ce acte aducem?",
+    "a": "Aduceți statutul actual, convocarea, procesul-verbal al ședinței și hotărârea prin care a fost aleasă noua conducere."
+   }
+  ]
  }
 }

@@ -12,3 +12,37 @@ Use case: photorealistic-natural. Asset type: portrait hero photograph for an ex
 ## Verificare
 
 Încadrarea a fost inspectată în browser la 1440 px și 390 px, fără overflow. Metadatele homepage-ului sunt identice cu cele de dinaintea schimbării imaginii. Build Astro reușit.
+
+## Revizia v3
+
+Versiunea actuală folosește `public/images/hero/hero-biserica-balanta-v3-{480,768,1122}w.{avif,webp}` pe prima pagină, la servicii și în articolele care preiau imaginea comună. Balanța stă direct pe birou. Paginile interioare folosesc o tranziție oblică spre fundal pe desktop și o estompare de sus pe ecranele mici.
+
+Promptul editării cu ImageGen integrat a fost următorul.
+
+Edit this exact portrait photograph at the same 4:5 framing. Remove the entire thick leather law book with the gold word LEGE underneath the brass scales, including its spine, cover, pages and shadow. Place the same brass scales directly on the warm wooden desk in its place. Keep the base near its existing height in the frame by extending the continuous polished desk surface behind it. Give the base a natural contact shadow and subtle reflection. Absolutely no writing, titles or replacement objects in that area. Keep the church, windows, trees, chair, warm golden light, foreground documents, pen and framing exactly as in the original. No other changes.
+
+## Imaginea pentru servicii
+
+Pagina Servicii și paginile domeniilor de activitate folosesc `public/images/hero/biserica-macbook-{640,1024,1672}w.{avif,webp}`. Imaginea este ilustrativă. Pagina Articole și articolele fără imagine proprie folosesc aceeași fotografie cu laptopul. Varianta v3 rămâne pe prima pagină.
+
+Promptul editării cu ImageGen integrat a fost următorul.
+
+Edit the supplied photo into a WIDE landscape 16:9 horizontal editorial photograph for a Romanian law office website. Keep exactly this warm natural morning light, the recognizable same stone church with pointed bell tower, its cross and the soft hilly townscape behind it seen through a large window. Remove all indoor plants, leaves, branches, twigs, brass balance scales, chair and books entirely. Replace the scales with a realistic thin open silver Apple MacBook Air resting directly on the rich warm wood desk in the right foreground, angled three-quarter rear view so the exterior aluminum lid with a single small accurately shaped dark Apple logo faces the viewer, a sliver of keyboard at left. The laptop must be fully in frame, resting on the wood, not obscuring any of the church. Only a neat paper and elegant dark pen beside the computer. Gentle realistic natural shadows and reflections. No other objects, no people, no readable text. Compose for a wide web banner: church tower centered at 39% from left with the cross 15% down from top, laptop centered at 69% from left with its base 86% down from top, leave outer 15% margins clear of key subjects. Clean airy window view with no distracting window frame cutting the church, muted soft hills, warm golden sunlight, premium photoreal photography. Full bleed landscape, no borders, no gradient or UI.
+
+## Varianta aleasă pentru Articole și Servicii
+
+Imaginea ilustrativă din atașamentul ales a fost exportată în `public/images/hero/birou-nuc-biserica-{640,1024,1672}w.{avif,webp}`. Este o scenă generată cu ImageGen integrat. Nu reprezintă un sediu verificat din Hârlău.
+
+### Compoziție
+
+Edit the reference photograph into one single premium realistic landscape 16:9 photograph for the photo half of a law office website. Keep the SAME stone church architecture, full pointed spire and cross through the window, Romanian hillside town. The church is the primary subject. Recompose as a wider environmental view in which the full classic wooden writing desk is visible with its crafted front edge and part of the drawers. IMPORTANT: the silver MacBook Air must be much SMALLER than in reference, about HALF its current linear size, only about one fifth of total image width. It is an incidental detail sitting far back on this large desk, never a product closeup. Preserve plausible scale and perspective. Keep the full laptop inside the frame, away from edges. Outer left 20% is expendable for a web fade. No indoor plants or branches, scales, books, humans, text, watermarks or UI. No typography or artificial fades. Bright fresh airy daylight, pale creamy walls with fine classical paneled woodwork, tall French windows, soft muted sage and blue hills. Slightly elevated camera. Classic French Louis XVI writing table of medium warm cherry wood, tapered legs, delicate brass trim, shallow drawers with brass ring pulls, a sliver of elegant upholstered chair on left. One very small CLOSED silver MacBook Air, subtle Apple emblem, sitting flat diagonally near the right rear of the desktop, with one neat folded ivory folio and fountain pen to its left. The dominant subject is the church with pointed spire at x=52%, a clear view over the town, crisp architectural detail. Quiet modern editorial photography, pale light, gentle highlights.
+
+### Birou și laptop
+
+Edit this exact reference photograph, variation 3. Keep the SAME bright French windows, the same view of the church, hills, soft sunlight across the parquet, the same framing and cream palette, the same camera viewpoint. Only two changes: (1) Replace the ornate antique writing table with a slightly more contemporary premium solid warm walnut wood desk of exactly the same footprint and position. Timeless transitional style: broad natural walnut grain, softly eased rounded corners, clean simple substantial straight tapered wooden legs and flush shallow drawers with minimal slim recessed pulls. No ornate gilt decoration, carving or brass feet. Still elegant and classic enough for a lawyer's office, not a cheap modern table. (2) Make the CLOSED thin silver MacBook Air on the right of the desktop moderately larger, about 40 percent larger in linear size than currently, realistic adult 13 inch laptop, about 17-18% of the full photograph width. One subtle dark Apple emblem. Keep the laptop closed, laying flat at a gentle diagonal beside the cream document folder and pen, clear gap between the two. No other changes. The church is the primary subject. No plants, scales, people, text, watermarks or extra objects. Landscape 16:9.
+
+### Îndepărtarea scaunului
+
+Edit this photo in place. Remove ONLY the upholstered chair on the far lower left, including the entire carved armrest, back, seat, shadow, and all chair parts. Fill in the small area it covered with the natural continuation of the cream paneled wall, baseboard, parquet floor and two left legs of the desk. No chair anywhere. Everything else unchanged: exact 1672 by 941 composition, framing, church, windows, lighting, hills, wooden desk, laptop and notepad. No new objects or text.
+
+Precise photo correction. Under the desk there are THREE visible wooden legs at left. Remove ONLY the middle one of those three, the vertical wooden leg at x=294 (17.5% from left), directly under the first drawer. Continue the parquet floor completely through this small gap. Keep the left front desk leg at x=180 and the left rear at x=369, and two legs on the right, four legs total. No chair. Everything else unchanged including the desk surface, silver laptop, window, church. Landscape 16:9.

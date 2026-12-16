@@ -6,7 +6,7 @@ export const prerender = false;
 export const GET: APIRoute = ({ url }) =>
   new Response(null, {
     status: 301,
-    headers: { Location: `/avocat-drept-penal-harlau${url.search}` },
+    headers: { Location: `/penal${url.search}` },
   });
 
 export const HEAD = GET;

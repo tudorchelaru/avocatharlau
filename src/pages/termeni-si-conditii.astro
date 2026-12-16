@@ -4,12 +4,11 @@ import PageHero from "../components/PageHero.astro";
 import { SITE } from "../data/site";
 
 export const prerender = true;
-const op = `${SITE.firm} (${SITE.name})`;
 ---
 
 <Base
   title="Termeni și condiții"
-  description={`Termenii și condițiile de utilizare a site-ului ${SITE.name}, operat de ${SITE.firm}.`}
+  description={`Termenii și condițiile de utilizare a site-ului ${SITE.name}.`}
   path="/termeni-si-conditii"
 >
   <PageHero
@@ -22,14 +21,14 @@ const op = `${SITE.firm} (${SITE.name})`;
       <div class="prose">
         <p>
           Vă rugăm să citiți cu atenție termenii și condițiile de utilizare a
-          site-ului {SITE.url}, operat de {op}. Prin accesarea și utilizarea
+          site-ului {SITE.url}, administrat de {SITE.firm}. Prin accesarea și utilizarea
           acestui site, acceptați acești termeni în integralitate.
         </p>
 
         <h2>1. Informații generale</h2>
         <p>
-          Acest site este operat de {op}. Site-ul are caracter informativ și
-          prezintă serviciile juridice oferite de avocații prezentați pe site.
+          Site-ul are caracter informativ și
+          prezintă serviciile juridice ale celor trei avocați.
         </p>
 
         <h2>2. Utilizarea site-ului</h2>
@@ -43,7 +42,7 @@ const op = `${SITE.firm} (${SITE.name})`;
         <h2>3. Proprietate intelectuală</h2>
         <p>
           Întregul conținut al site-ului, incluzând texte, elemente grafice,
-          design și structură, este proprietatea {op} și este protejat de
+          design și structură, aparține titularilor drepturilor de autor și este protejat de
           legislația română și internațională privind drepturile de autor și
           proprietatea intelectuală. Reproducerea, distribuirea sau utilizarea
           conținutului fără acordul prealabil scris este interzisă.

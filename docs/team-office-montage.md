@@ -6,9 +6,9 @@ Persoanele nu sunt regenerate cu AI. Imaginile sursă sunt redimensionate propor
 
 Instrumentul integrat image_gen a fost folosit doar pentru fundalul gol de birou, cu perete verde și masă, fără persoane. Imaginea nu documentează un sediu real și este etichetată ca fotomontaj.
 
-Fișier final: `public/images/hero/avocati-fotomontaj-original.png`, 1536×1024. Variante AVIF/WebP: 768, 1200 și 1536 px.
+Fișier final: `assets/work/images/hero/avocati-fotomontaj-original.png`, 1536×1024. Variante AVIF/WebP: 768, 1200 și 1536 px.
 
-Sursă Andreea: `public/images/hero/sources/andreea-chelaru-5F8A4484.jpg`.
+Sursă Andreea: `assets/work/images/hero/sources/andreea-chelaru-5F8A4484.jpg`.
 
 Surse Răzvan și Roxana: fotografiile WebP originale de 600 px din `public/images/echipa/`. Fotografiile profilurilor au rămas intacte.
 
