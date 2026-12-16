@@ -22,9 +22,10 @@ const { contact = false } = Astro.props;
         alt="" loading="eager" aria-hidden="true" />
       <Image class="clothes" src={clothes} width={1536} format="webp" quality={90}
         alt="" loading="eager" aria-hidden="true" />
-      <img class="portrait" src="/images/hero/avocat-harlau-razvan-botezatu-contact.webp"
-        width="1536" height="1024" alt="" loading="eager" aria-hidden="true" />
     )}
+    <img class="portrait"
+      src={contact ? "/images/hero/avocat-harlau-razvan-botezatu-contact.webp" : "/images/hero/avocat-harlau-razvan-botezatu-despre-noi.webp"}
+      width="1536" height="1024" alt="" loading="eager" aria-hidden="true" />
 </div>
 
 <style>
