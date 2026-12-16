@@ -1,0 +1,76 @@
+---
+import { Image } from "astro:assets";
+import wall from "../assets/fundal-contact.png";
+interface Props { contact?: boolean }
+const { contact = false } = Astro.props;
+---
+
+<div class="team-photo">
+    <picture>
+      <source type="image/avif" srcset="/images/hero/avocati-harlau-biblioteca-768w.avif 768w, /images/hero/avocati-harlau-biblioteca-1200w.avif 1200w, /images/hero/avocati-harlau-biblioteca-1536w.avif 1536w" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 56vw, min(54vw, 724px)" />
+      <img
+        src="/images/hero/avocati-harlau-biblioteca-1200w.webp"
+        srcset="/images/hero/avocati-harlau-biblioteca-768w.webp 768w, /images/hero/avocati-harlau-biblioteca-1200w.webp 1200w, /images/hero/avocati-harlau-biblioteca-1536w.webp 1536w"
+        sizes="(max-width: 767px) 100vw, (max-width: 1023px) 56vw, min(54vw, 724px)"
+        width="1536" height="1024" fetchpriority="high"
+        alt="Avocații Andreea Chelaru, Răzvan Botezatu și Roxana Chiperi la birou, fotomontaj"
+      />
+    </picture>
+    {contact && (
+      <Image class="wall" src={wall} width={1536} format="webp" quality={88}
+        alt="" loading="eager" aria-hidden="true" />
+    )}
+</div>
+
+<style>
+  .team-photo {
+    position: relative;
+    align-self: stretch;
+    isolation: isolate;
+    mask-image: linear-gradient(90deg, transparent, rgb(0 0 0 / 32%) 4%, rgb(0 0 0 / 86%) 13%, #000 18%);
+  }
+  .team-photo img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+  /* Match the photograph's crop exactly. If masking fails the base photo remains visible. */
+  .team-photo .wall { display: none; }
+  @supports (mask-image: url("")) {
+    .team-photo .wall {
+      display: block;
+      mask: url("/images/hero/fundal-contact.svg") center 30% / cover no-repeat;
+    }
+  }
+  @media (min-width: 1024px) {
+    .team-photo {
+      /* Extend the canvas left by 34% of the original column. The right 65%
+         of this wider canvas stays sharp, including all three faces. */
+      --extension: 0.34;
+      --fade: calc(100% - 100% / (1 + var(--extension)));
+      margin-left: calc(-100% * var(--extension));
+      mask-image: linear-gradient(90deg, transparent, rgb(0 0 0 / 6%) 10%, rgb(0 0 0 / 23%) 20%, rgb(0 0 0 / 64%) 28%, #000 35%);
+      pointer-events: none;
+    }
+    .team-photo img { right: 0; width: calc(100% - var(--fade)); }
+    /* Blend the window into the text column without stretching the portrait. */
+    .team-photo::after {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 35%;
+      background: url("/images/hero/avocati-harlau-biblioteca-768w.webp") left center / 1250% 100% no-repeat;
+      filter: blur(22px);
+      backdrop-filter: blur(20px);
+      mask-image: linear-gradient(90deg, black 73%, transparent);
+    }
+  }
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .team-photo { mask-image: linear-gradient(90deg, transparent, rgb(0 0 0 / 12%) 3%, rgb(0 0 0 / 80%) 11%, #000 15%); }
+  }
+  @media (max-width: 767px) {
+    .team-photo { aspect-ratio: 3 / 2; mask-image: linear-gradient(transparent, #000 9%); }
+  }
+</style>

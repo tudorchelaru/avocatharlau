@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <!-- Only the wall is visible. The three people and desk stay in the original photograph. -->
+  <defs>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+  </defs>
+  <path filter="url(#soft)" fill="white" d="
+    M206 -24 H1560 V631 L1484 626 Q1450 554 1428 546 L1358 533
+    C1363 512 1351 507 1333 491 Q1348 474 1331 445
+    C1346 397 1301 303 1238 296 C1166 280 1095 370 1107 427
+    C1124 481 1089 500 1099 537 Q1059 545 1044 560 L1026 631
+    L1020 511 Q1018 473 985 469 L862 467 L777 433 L795 375
+    Q804 332 781 340 C759 222 606 239 616 368 Q606 366 620 409
+    L633 441 L642 449 L529 499 L476 593 L454 521 Q469 470 433 442
+    C477 368 468 311 475 238 C467 163 454 111 390 114
+    C311 110 278 198 277 317 L242 324 L206 317 Z"/>
+</svg>

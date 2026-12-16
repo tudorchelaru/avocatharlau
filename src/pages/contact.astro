@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import TeamPhoto from "../components/TeamPhoto.astro";
 import PageHero from "../components/PageHero.astro";
 import Portrait from "../components/Portrait.astro";
 import { SITE, TEAM } from "../data/site";
@@ -25,7 +26,9 @@ const contactPage = {
     title="Contact și programări"
     lead="Pentru o consultație, sună unul dintre avocați, scrie-ne pe WhatsApp sau folosește formularul de mai jos."
     crumbs={[{ label: "Contact" }]}
-  />
+  >
+    <TeamPhoto slot="photo" contact />
+  </PageHero>
 
   <section class="section">
     <div class="wrap contact">
